@@ -131,7 +131,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--line);
       <li><a href="#h10"><span class="n">10</span>휴머노이드 순환 코스 한 바퀴</a></li>
       <li><a href="#h10b"><span class="n">10</span>위에서 본 한 바퀴</a></li>
       <li><a href="#h10c"><span class="n">10</span>남은 과제: 10cm 계단</a></li>
-      <li><a href="#p11"><span class="n">11</span>PLC 신호등 제어</a></li>
+      <li><a href="#p11"><span class="n">11</span>PLC 삼거리 신호등</a></li>
     </ul>
   </nav>
 
@@ -254,8 +254,8 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--line);
   <section class="clip" id="p11">
     <div class="head">
       <span class="slide">11장</span>
-      <h3>PLC 신호등 제어: 6단계 순차 동작</h3>
-      <p class="week">출력 램프가 정해진 순서와 시간으로 바뀝니다</p>
+      <h3>PLC: T자형 삼거리 신호등 제어 (수업 과제)</h3>
+      <p class="week">A 동쪽 큰길 · B 서쪽 큰길 · C 남쪽 옆길 · 60초 주기</p>
     </div>
     <div class="media">
       <video src="../v/plc_light.mp4" poster="../p/plc_light.jpg" controls muted loop playsinline preload="metadata"></video>
@@ -263,9 +263,9 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--line);
     </div>
     <div class="text">
       <dl>
-        <div><dt>순서</dt><dd>6단계가 25 · 5 · 5 · 5 · 15 · 5초씩 켜진 뒤 처음으로 돌아갑니다.</dd></div>
-        <div><dt>구조</dt><dd>각 단계는 자기유지하고, 다음 단계가 켜지면 스스로 꺼집니다.</dd></div>
-        <div><dt>정지</dt><dd>정지 버튼은 모든 단계에 끊는 접점으로 넣었습니다.</dd></div>
+        <div><dt>순서</dt><dd>C 통행(25초) → A 직진 · 좌회전(10초) → A · B 함께 직진(15초)이 황색 5초를 사이에 두고 반복됩니다.</dd></div>
+        <div><dt>안전 조건</dt><dd>A가 좌회전하는 동안 B는 적색, C가 통행하는 동안 A · B는 모두 적색입니다.</dd></div>
+        <div><dt>구조</dt><dd>각 단계는 자기유지하고, 다음 단계가 켜지면 꺼집니다. 정지 버튼은 모든 단계에 b접점으로 넣었습니다.</dd></div>
       </dl>
     </div>
   </section>
