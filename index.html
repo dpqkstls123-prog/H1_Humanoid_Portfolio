@@ -119,7 +119,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--line);
     <div class="eyebrow">PORTFOLIO · VIDEO</div>
     <h1>H1 휴머노이드 시뮬레이션 · 강화학습 프로젝트 영상 모음</h1>
     <p class="lede">포트폴리오 PDF에 장면 캡처로 실린 영상을 여기서 직접 재생할 수 있습니다. 각 영상의 번호는 PDF의 슬라이드 번호이고, 오른쪽 핵심 포인트는 PDF와 같은 내용입니다.</p>
-    <div class="who"><b>채성주</b> · 2026.09 ~ 11 · Unitree H1 / H1_2 · ROS 2 · Gazebo · MuJoCo</div>
+    <div class="who"><b>채성주</b> · 2026.09 ~ 12 · Unitree H1 / H1_2 · ROS 2 · Gazebo · MuJoCo</div>
   </header>
 
   <nav aria-label="슬라이드별 영상">
@@ -131,10 +131,14 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--line);
       <li><a href="#s15"><span class="n">15</span>공식 학습 환경</a></li>
       <li><a href="#s16"><span class="n">16</span>학습 횟수별 8° 경사</a></li>
       <li><a href="#s22"><span class="n">22</span>12° 경사 비교</a></li>
-      <li><a href="#s24"><span class="n">24</span>사람 계단 동작 변환</a></li>
+      <li><a href="#s24"><span class="n">24</span>모방 학습: 20cm 계단</a></li>
+      <li><a href="#s27"><span class="n">27</span>순환 코스 한 바퀴</a></li>
       <li><a href="#x1"><span class="n">추가 · 11</span>평가 환경 재시험</a></li>
       <li><a href="#x2"><span class="n">추가 · 16·17</span>4만 회 vs 1만 회</a></li>
       <li><a href="#x3"><span class="n">추가 · 20·21</span>진척 보상 vs 대조군</a></li>
+      <li><a href="#x4"><span class="n">추가 · 23</span>보상별 12° 경사</a></li>
+      <li><a href="#x5"><span class="n">추가 · 27</span>위에서 본 한 바퀴</a></li>
+      <li><a href="#x6"><span class="n">추가 · 26</span>10cm 계단 시도</a></li>
     </ul>
   </nav>
 
@@ -211,7 +215,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--line);
       <dl>
         <div><dt>지형</dt><dd>계단 · 경사 · 거친 바닥 · 물결 지형이 10단계 난이도로 깔린 맵입니다.</dd></div>
         <div><dt>커리큘럼</dt><dd>잘 걸으면 더 어려운 지형으로, 넘어지면 쉬운 지형으로 옮겨 갑니다.</dd></div>
-        <div><dt>재현</dt><dd>1,024대를 동시에 40,000회 학습해 공식 경험량의 99.99%를 맞췄습니다.</dd></div>
+        <div><dt>재현</dt><dd>1,024대를 동시에 40,000회 학습해, 공식(4,096대 × 10,001회)과 비슷한 경험량을 확보했습니다.</dd></div>
       </dl>
     </div>
   </section>
@@ -258,18 +262,39 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--line);
   <section class="clip" id="s24">
     <div class="head">
       <span class="slide">슬라이드 24</span>
-      <h3>⑧ 사람의 계단 동작을 H1_2 몸에 옮기기</h3>
-      <p class="week">13주차 · 모션캡처 → GMR 리타게팅 → H1_2 27관절</p>
+      <h3>⑧ 모방 학습: 사람 동작대로 20cm 계단 4단 오르기</h3>
+      <p class="week">13주차 · 모션캡처(AMASS · KIT) → H1_2 27관절 변환 → 따라 하도록 강화학습</p>
     </div>
     <div class="media">
-      <video src="v/w13_m2_r.mp4" poster="p/w13_m2_r.jpg" controls muted loop playsinline preload="metadata"></video>
-      <p class="cap">사람 계단 동작(AMASS · KIT)을 H1_2로 변환 · 단 높이 20.4cm</p>
+      <video src="v/w13_m2_p.mp4" poster="p/w13_m2_p.jpg" controls muted loop playsinline preload="metadata"></video>
+      <p class="cap">단 높이 20.4cm × 4단 · 왼쪽: 사람 → H1_2 변환 기준 동작 / 오른쪽: 학습한 정책 · 10초</p>
     </div>
     <div class="text">
       <dl>
-        <div><dt class="good">무릎</dt><dd>20cm 단을 넘기려고 높이 들어 올립니다.</dd></div>
-        <div><dt class="good">상체</dt><dd>오를 때 앞으로 숙여 무게중심을 옮깁니다.</dd></div>
-        <div><dt class="ctrl">주의</dt><dd>변환한 "기준 동작"의 재생입니다. 학습은 이 동작을 물리 시뮬레이션 안에서 따라 하게 만드는 과정입니다.</dd></div>
+        <div><dt>왼쪽 영상</dt><dd>사람 동작을 로봇 관절로 옮긴 기준 동작입니다.</dd></div>
+        <div><dt>오른쪽 영상</dt><dd>기준 동작을 따라 하도록 학습한 정책입니다.</dd></div>
+        <div><dt class="good">결과</dt><dd>20.4cm 4단을 7.4초에 올라 0.77m 높아졌습니다.</dd></div>
+        <div><dt class="ctrl">대비</dt><dd>보행 보상만으로는 10cm 계단도 못 올랐습니다.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="clip" id="s27">
+    <div class="head">
+      <span class="slide">슬라이드 27</span>
+      <h3>⑨ 순환 코스 한 바퀴 완주</h3>
+      <p class="week">14주차 · 지형별 보상 정책(seed 43) · 기본 코스(12° 경사 · 5cm 계단)</p>
+    </div>
+    <div class="media">
+      <video src="v/w14_lapf.mp4" poster="p/w14_lapf.jpg" controls muted loop playsinline preload="metadata"></video>
+      <p class="cap">뒤에서 따라가며 본 한 바퀴 52m · 122초에 완주 · 4배속</p>
+    </div>
+    <div class="text">
+      <dl>
+        <div><dt>노란 선</dt><dd>따라가야 할 중심선입니다. 모서리에서 감속합니다.</dd></div>
+        <div><dt class="good">경사</dt><dd>12° 오르막 · 내리막을 넘어지지 않고 지납니다.</dd></div>
+        <div><dt class="good">계단</dt><dd>5cm 계단 6단을 오르고 내립니다.</dd></div>
+        <div><dt>이탈</dt><dd>중심선에서 평균 0.20m 벗어났습니다.</dd></div>
       </dl>
     </div>
   </section>
@@ -329,6 +354,63 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--line);
         <div><dt class="ctrl">오른쪽</dt><dd>대조군도 경사를 오르기 시작합니다.</dd></div>
         <div><dt class="good">왼쪽</dt><dd>진척 보상 쪽이 더 빠르고 더 멀리 갑니다. 평지 속도 0.52 vs 0.28m/s입니다.</dd></div>
         <div><dt class="bad">대가</dt><dd>진척 보상 쪽 낙상 비율이 1.5%에서 19%로 늘었습니다.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="clip" id="x4">
+    <div class="head">
+      <span class="slide extra">관련 슬라이드 23</span>
+      <h3>⑧ 보상별 12° 경사: 기준 · 상체 숙임 · 선 따라가기</h3>
+      <p class="week">13주차 · 같은 출발 위치 · 전진 0.5m/s 명령 · 각 실험의 최고 정책</p>
+    </div>
+    <div class="media">
+      <video src="v/w13_s12.mp4" poster="p/w13_s12.jpg" controls muted loop playsinline preload="metadata"></video>
+      <p class="cap">12° 경사 · 왼쪽부터 기준(새 보상 없음) · 상체 숙임 · 선 따라가기 · 10초</p>
+    </div>
+    <div class="text">
+      <dl>
+        <div><dt class="ctrl">기준</dt><dd>10초에 3.22m 전진했고, 옆으로 1.11m 벗어났습니다.</dd></div>
+        <div><dt>상체 숙임</dt><dd>3.91m 전진했고, 옆으로 1.42m 벗어났습니다.</dd></div>
+        <div><dt class="good">선 따라가기</dt><dd>4.13m로 가장 멀리 가고, 옆 이탈도 0.57m로 가장 작았습니다.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="clip" id="x5">
+    <div class="head">
+      <span class="slide extra">관련 슬라이드 27</span>
+      <h3>⑨ 위에서 본 순환 코스 한 바퀴</h3>
+      <p class="week">14주차 · 슬라이드 27과 같은 시행</p>
+    </div>
+    <div class="media">
+      <video src="v/w14_lapt.mp4" poster="p/w14_lapt.jpg" controls muted loop playsinline preload="metadata"></video>
+      <p class="cap">13m × 13m 코스 · 시계 방향 · 위쪽 변 = 경사, 아래쪽 변 = 계단 · 4배속</p>
+    </div>
+    <div class="text">
+      <dl>
+        <div><dt>코스</dt><dd>평지 → 경사 오르막 · 내리막 → 평지 → 계단 오르막 · 내리막 → 평지 순서입니다.</dd></div>
+        <div><dt>속도</dt><dd>직선은 0.5m/s, 모서리 근처는 0.3m/s로 명령했습니다.</dd></div>
+        <div><dt class="good">완주</dt><dd>같은 조건 5번 모두 122 ~ 129초에 한 바퀴를 돌았습니다.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="clip" id="x6">
+    <div class="head">
+      <span class="slide extra">관련 슬라이드 26</span>
+      <h3>⑨ 남은 과제: 10cm 계단</h3>
+      <p class="week">14주차 · 도전 코스(12° 경사 · 10cm 계단)</p>
+    </div>
+    <div class="media">
+      <video src="v/w14_st10.mp4" poster="p/w14_st10.jpg" controls muted loop playsinline preload="metadata"></video>
+      <p class="cap">지형별 보상 정책(seed 43) · 10cm 계단 6단 · 1배속</p>
+    </div>
+    <div class="text">
+      <dl>
+        <div><dt class="good">변화</dt><dd>13주차 정책은 계단 앞에서 멈췄지만, 이 정책은 오르기를 시도합니다.</dd></div>
+        <div><dt class="bad">한계</dt><dd>아래쪽 몇 단을 오른 뒤 더 나아가지 못했습니다.</dd></div>
+        <div><dt class="ctrl">다음</dt><dd>사람 계단 동작을 보상에 더하는 실험으로 이어갈 과제입니다.</dd></div>
       </dl>
     </div>
   </section>
