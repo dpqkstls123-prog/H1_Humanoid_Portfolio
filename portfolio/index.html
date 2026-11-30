@@ -119,28 +119,69 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--line);
     <div class="eyebrow">PORTFOLIO · VIDEO</div>
     <h1>채성주 포트폴리오 영상 모음</h1>
     <p class="lede">제출용 포트폴리오 PDF에 장면 캡처로 실린 영상을 여기서 직접 재생할 수 있습니다. 각 영상의 번호는 PDF의 장 번호입니다.</p>
-    <div class="who"><b>채성주</b> · 원광대학교 전자융합공학과 · AI 비전 로봇팔 · H1 휴머노이드 강화학습 · PLC</div>
+    <div class="who"><b>채성주</b> · 원광대학교 전자융합공학과 · 카메라 2축 트래킹 · AI 비전 로봇팔 · H1 휴머노이드 강화학습 · PLC</div>
   </header>
 
   <nav aria-label="장별 영상">
     <p>장 번호를 누르면 해당 영상으로 이동합니다.</p>
     <ul class="index">
-      <li><a href="#a5"><span class="n">5</span>로봇팔 그리퍼 교체</a></li>
-      <li><a href="#a6"><span class="n">6</span>로봇팔 자율 Pick &amp; Place</a></li>
-      <li><a href="#h9"><span class="n">9</span>휴머노이드 보상 효과 비교</a></li>
-      <li><a href="#h10"><span class="n">10</span>휴머노이드 순환 코스 한 바퀴</a></li>
-      <li><a href="#h10b"><span class="n">10</span>위에서 본 한 바퀴</a></li>
-      <li><a href="#h10c"><span class="n">10</span>남은 과제: 10cm 계단</a></li>
-      <li><a href="#p11"><span class="n">11</span>PLC 삼거리 신호등</a></li>
+      <li><a href="#t4"><span class="n">4</span>트래킹 위성기어 조립</a></li>
+      <li><a href="#t5"><span class="n">5</span>트래킹 PID 60°</a></li>
+      <li><a href="#a5"><span class="n">7</span>로봇팔 그리퍼 교체</a></li>
+      <li><a href="#a6"><span class="n">8</span>로봇팔 자율 Pick &amp; Place</a></li>
+      <li><a href="#h9"><span class="n">11</span>휴머노이드 보상 효과 비교</a></li>
+      <li><a href="#h10"><span class="n">12</span>휴머노이드 순환 코스 한 바퀴</a></li>
+      <li><a href="#h10b"><span class="n">12</span>위에서 본 한 바퀴</a></li>
+      <li><a href="#h10c"><span class="n">12</span>남은 과제: 10cm 계단</a></li>
+      <li><a href="#p11"><span class="n">13</span>PLC 삼거리 신호등</a></li>
     </ul>
   </nav>
 
-  <h2 class="group">1. AI 비전 로봇팔 Pick &amp; Place</h2>
+  <h2 class="group">1. 카메라 2축 트래킹</h2>
+  <p class="group-note">캡스톤디자인 1 · 2025.10 ~ 12 · 3인 팀 팀장 · <a href="../track/">트래킹 영상 전체 보기</a></p>
+
+  <section class="clip" id="t4">
+    <div class="head">
+      <span class="slide">4장</span>
+      <h3>직접 설계한 16 : 32 : 80 위성기어 조립</h3>
+      <p class="week">Fusion 360 설계 · 3D 프린팅 출력</p>
+    </div>
+    <div class="media">
+      <video src="../track/v/tr01_gear_assembly.mp4" poster="../track/p/tr01_gear_assembly.jpg" controls muted loop playsinline preload="metadata"></video>
+      <p class="cap">출력한 위성기어를 조립해 맞물림을 확인하는 장면</p>
+    </div>
+    <div class="text">
+      <dl>
+        <div><dt>구조</dt><dd>링기어 고정 · 썬기어 입력 · 캐리어 출력으로 6 : 1 감속, 모터를 회전축 가운데에 둡니다.</dd></div>
+        <div><dt class="ctrl">재설계</dt><dd>25 : 30 : 85는 맞물리지 않아 16 : 32 : 80으로 다시 설계했습니다.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="clip" id="t5">
+    <div class="head">
+      <span class="slide">5장</span>
+      <h3>엔코더 PID: 목표 60° → 59.77°</h3>
+      <p class="week">모터 단독 시험 · Kp 4.0 · Ki 0.09 · Kd 0.48</p>
+    </div>
+    <div class="media">
+      <video src="../track/v/tr04_pid_60.mp4" poster="../track/p/tr04_pid_60.jpg" controls muted loop playsinline preload="metadata"></video>
+      <p class="cap">목표 각도로 돌아 멈추는 장면과 시리얼 로그</p>
+    </div>
+    <div class="text">
+      <dl>
+        <div><dt class="good">결과</dt><dd>정지 오차 0.23°로 목표 각도에 멈췄습니다.</dd></div>
+        <div><dt>디버깅</dt><dd>엔코더 전원 역결선, 활성화 핀 누락, 감속비 30 → 51 오류를 차례로 찾아 고쳤습니다.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <h2 class="group">2. AI 비전 로봇팔 Pick &amp; Place</h2>
   <p class="group-note">캡스톤디자인 · 2026.03 ~ 06 · 4인 팀 팀장 · 교내 캡스톤디자인 경진대회 공학부문 우수상 · <a href="../arm/">로봇팔 영상 전체 보기</a></p>
 
   <section class="clip" id="a5">
     <div class="head">
-      <span class="slide">5장</span>
+      <span class="slide">7장</span>
       <h3>그리퍼 교체 전: 한쪽 턱만 움직이는 기본 그리퍼</h3>
       <p class="week">교체 전 기록</p>
     </div>
@@ -158,7 +199,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--line);
 
   <section class="clip" id="a6">
     <div class="head">
-      <span class="slide">6장</span>
+      <span class="slide">8장</span>
       <h3>결과: 오른팔 자율 Pick &amp; Place</h3>
       <p class="week">사람이 좌표를 입력하지 않은 실행</p>
     </div>
@@ -174,12 +215,12 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--line);
     </div>
   </section>
 
-  <h2 class="group">2. H1 휴머노이드 강화학습</h2>
+  <h2 class="group">3. H1 휴머노이드 강화학습</h2>
   <p class="group-note">세미나 · 2026.09 ~ 12 · 개인 · 시뮬레이션(MuJoCo) · <a href="../">휴머노이드 영상 전체 보기</a></p>
 
   <section class="clip" id="h9">
     <div class="head">
-      <span class="slide">9장</span>
+      <span class="slide">11장</span>
       <h3>보상 효과 비교: 12° 경사</h3>
       <p class="week">왼쪽 진척 보상 / 오른쪽 대조군(보상 없이 더 학습)</p>
     </div>
@@ -197,7 +238,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--line);
 
   <section class="clip" id="h10">
     <div class="head">
-      <span class="slide">10장</span>
+      <span class="slide">12장</span>
       <h3>순환 코스 한 바퀴 완주 (52m)</h3>
       <p class="week">기본 코스 · 12° 경사 · 5cm 계단 · 122초에 완주</p>
     </div>
@@ -215,7 +256,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--line);
 
   <section class="clip" id="h10b">
     <div class="head">
-      <span class="slide">10장</span>
+      <span class="slide">12장</span>
       <h3>위에서 본 순환 코스 한 바퀴</h3>
       <p class="week">위 영상과 같은 시행</p>
     </div>
@@ -232,7 +273,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--line);
 
   <section class="clip" id="h10c">
     <div class="head">
-      <span class="slide">10장</span>
+      <span class="slide">12장</span>
       <h3>남은 과제: 10cm 계단</h3>
       <p class="week">도전 코스 · 1배속</p>
     </div>
@@ -248,12 +289,12 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--line);
     </div>
   </section>
 
-  <h2 class="group">3. PLC 수업 실습</h2>
+  <h2 class="group">4. PLC 수업 실습</h2>
   <p class="group-note">LS XG5000 래더 프로그램 · 실습 장비</p>
 
   <section class="clip" id="p11">
     <div class="head">
-      <span class="slide">11장</span>
+      <span class="slide">13장</span>
       <h3>PLC: T자형 삼거리 신호등 제어 (수업 과제)</h3>
       <p class="week">A 동쪽 큰길 · B 서쪽 큰길 · C 남쪽 옆길 · 60초 주기</p>
     </div>
