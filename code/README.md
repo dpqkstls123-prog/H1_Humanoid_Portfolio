@@ -14,7 +14,7 @@ Unitree H1_2(27관절) 휴머노이드가 경사 · 계단을 걷도록 강화�
 | `evaluation/` | `robust_eval_core.py`, `evaluate.py` | **정책 평가.** 무작위 출발 조건 5개(위치 ±0.1m · 방향 ±5° · 관절 ±0.02rad) × 시험 4개(평지 · 8° · 12° 경사 · 5cm 계단) = 20회. 마지막 저장 시점 대신 이 점수로 정책을 골랐습니다. | 10장 |
 | | `verify.py` | 학교 PC로 옮긴 뒤 GPU · 환경 · 평가 결과가 집 PC와 같은지 점검하고 보고서로 남김 | |
 | `course/` | `course.py` | **52m 순환 코스.** 13m × 13m 사각형에 경사 · 계단 변을 둔 MuJoCo 지형 생성, 지형 종류 판별(지형별 보상용), 중심선을 따라가는 속도 명령(1m 앞 점 추종, 모서리 감속). | 12장 |
-| `mimic/` | `analyze_stair_reference.py` | 사람 계단 동작(AMASS · KIT)에서 한 걸음을 잘라 무릎 · 고관절 · 상체 · 발 높이 기준 곡선을 만드는 분석 | 상세본 |
+| `mimic/` | `analyze_stair_reference.py` | 사람 계단 동작(AMASS · KIT)에서 한 걸음을 잘라 무릎 · 고관절 · 상체 · 발 높이 기준 곡선을 만드는 분석 | - |
 | `training_ops/` | `train_worker.py`, `monitor.py`, `training_config.py` | **무인 학습 운영.** 정해진 횟수까지 학습하고, 멈추면 마지막 체크포인트에서 이어서 돌리며, 디스크 공간과 설정 스냅샷을 관리합니다. `training_config.py`에서 진척 보상(가중치 0.5)을 공식 보상 16개에 더합니다. | 9장 |
 
 ## 주요 결과
