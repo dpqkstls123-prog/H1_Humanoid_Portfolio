@@ -119,7 +119,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--line);
     <div class="eyebrow">PORTFOLIO · VIDEO</div>
     <h1>채성주 포트폴리오 영상 모음</h1>
     <p class="lede">제출용 포트폴리오 PDF에 장면 캡처로 실린 영상을 여기서 직접 재생할 수 있습니다. 각 영상의 번호는 PDF의 장 번호입니다.</p>
-    <div class="who"><b>채성주</b> · 원광대학교 전자융합공학과 · 카메라 2축 트래킹 · AI 비전 로봇팔 · H1 휴머노이드 강화학습 · PLC</div>
+    <div class="who"><b>채성주</b> · 원광대학교 전자융합공학과 · 카메라 2축 트래킹 · AI 비전 로봇팔 · H1_2 휴머노이드 강화학습</div>
   </header>
 
   <nav aria-label="장별 영상">
@@ -133,7 +133,6 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--line);
       <li><a href="#h10"><span class="n">12</span>휴머노이드 순환 코스 한 바퀴</a></li>
       <li><a href="#h10b"><span class="n">12</span>위에서 본 한 바퀴</a></li>
       <li><a href="#h10c"><span class="n">12</span>남은 과제: 10cm 계단</a></li>
-      <li><a href="#p11"><span class="n">13</span>PLC 삼거리 신호등</a></li>
     </ul>
   </nav>
 
@@ -215,7 +214,7 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--line);
     </div>
   </section>
 
-  <h2 class="group">3. H1 휴머노이드 강화학습</h2>
+  <h2 class="group">3. H1_2 휴머노이드 강화학습</h2>
   <p class="group-note">세미나 · 2026.09 ~ 12 · 개인 · 시뮬레이션(MuJoCo) · <a href="../">휴머노이드 영상 전체 보기</a></p>
 
   <section class="clip" id="h9">
@@ -285,28 +284,6 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--line);
       <dl>
         <div><dt class="good">변화</dt><dd>이전 정책은 계단 앞에서 멈췄지만, 이 정책은 오르기를 시도합니다.</dd></div>
         <div><dt class="bad">한계</dt><dd>아래쪽 몇 단을 오른 뒤 더 나아가지 못했습니다.</dd></div>
-      </dl>
-    </div>
-  </section>
-
-  <h2 class="group">4. PLC 수업 실습</h2>
-  <p class="group-note">LS XG5000 래더 프로그램 · 실습 장비</p>
-
-  <section class="clip" id="p11">
-    <div class="head">
-      <span class="slide">13장</span>
-      <h3>PLC: T자형 삼거리 신호등 제어 (수업 과제)</h3>
-      <p class="week">A 동쪽 큰길 · B 서쪽 큰길 · C 남쪽 옆길 · 60초 주기</p>
-    </div>
-    <div class="media">
-      <video src="../v/plc_light.mp4" poster="../p/plc_light.jpg" controls muted loop playsinline preload="metadata"></video>
-      <p class="cap">1배속 · 63초 · 자막: 단계 · 방향별 신호 · 남은 시간</p>
-    </div>
-    <div class="text">
-      <dl>
-        <div><dt>순서</dt><dd>C 통행(25초) → A 직진 · 좌회전(10초) → A · B 함께 직진(15초)이 황색 5초를 사이에 두고 반복됩니다.</dd></div>
-        <div><dt>안전 조건</dt><dd>A가 좌회전하는 동안 B는 적색, C가 통행하는 동안 A · B는 모두 적색입니다.</dd></div>
-        <div><dt>구조</dt><dd>각 단계는 자기유지하고, 다음 단계가 켜지면 꺼집니다. 정지 버튼은 모든 단계에 b접점으로 넣었습니다.</dd></div>
       </dl>
     </div>
   </section>
