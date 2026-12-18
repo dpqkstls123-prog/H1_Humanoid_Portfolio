@@ -1,0 +1,105 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>채성주 | H1 휴머노이드 프로젝트</title><meta name="description" content="ROS 2·강화학습 기반 H1 휴머노이드 보행 시스템 구축, 실험 및 검증 영상."><style>
+:root{color-scheme:light;--navy:#13263d;--ink:#172c42;--muted:#52677a;--teal:#087d79;--paper:#f4f7f6;--line:#d8e0e4;--white:#fff;--accent:#7fd5ca}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:100px}body{margin:0;background:var(--paper);font-family:"Noto Sans KR","Malgun Gothic",system-ui,sans-serif;line-height:1.7;color:var(--ink);word-break:keep-all}a{color:var(--teal);text-underline-offset:.25em}a:focus-visible,button:focus-visible,video:focus-visible{outline:3px solid #e7a764;outline-offset:4px}header{background:var(--navy);color:white;border-top:7px solid var(--teal)}.wrap{max-width:1180px;margin:0 auto;padding:0 36px}.hero{padding:60px 0 50px;display:grid;grid-template-columns:1.06fr .94fr;gap:44px;align-items:center}.eyebrow{color:var(--accent);font-weight:750;font-size:.94rem;letter-spacing:.06em}.hero h1{margin:10px 0 18px;font-size:clamp(2rem,4.2vw,3.05rem);line-height:1.23;letter-spacing:-.035em}.hero p{font-size:1.08rem;color:#ccdae2;margin:0 0 22px;max-width:32rem}.hero .meta{font-size:.95rem;color:#b8cbd6}.hero-visual{margin:0;border:1px solid #4b647a;background:#0b1929;padding:10px}.hero-visual img{width:100%;display:block;aspect-ratio:16/9;object-fit:contain;background:#0b1929}.hero-visual figcaption{font-size:.9rem;color:#c0d1dc;padding:9px 5px 2px}.primary{display:inline-block;border:0;background:#087d79;color:white;padding:12px 21px;font-weight:700;text-decoration:none;border-radius:4px}.nav{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line)}.nav .wrap{display:flex;gap:8px;overflow-x:auto;white-space:nowrap;scrollbar-width:thin}.nav a{padding:14px 16px;text-decoration:none;font-weight:700;color:var(--ink);font-size:.95rem;border-bottom:3px solid transparent}.nav a:hover,.nav a:focus-visible{color:var(--teal);border-bottom-color:var(--teal)}.results{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:32px}.stat{background:white;border-top:5px solid var(--teal);padding:22px 24px;min-width:0}.stat strong{display:block;color:var(--teal);font-size:clamp(1.75rem,3vw,2.5rem);line-height:1.3;letter-spacing:-.035em}.stat b{display:block;margin-top:7px;font-size:1.04rem}.stat span{display:block;color:var(--muted);font-size:.93rem;margin-top:5px}.section{padding:52px 0 14px;scroll-margin-top:40px}.section h2{font-size:clamp(1.65rem,3vw,2.15rem);line-height:1.3;letter-spacing:-.035em;margin:0 0 8px}.section .intro{color:var(--muted);margin:0 0 19px;font-size:1rem}.jump{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}.jump a{font-size:.9rem;color:var(--teal);background:#e2eeeb;border:1px solid #d5e5e1;text-decoration:none;padding:5px 11px;border-radius:4px}.jump a:hover{text-decoration:underline}.video-card{scroll-margin-top:90px;background:white;border:1px solid var(--line);margin:0 0 20px;padding:25px 28px;box-shadow:0 4px 10px #13263d06}.video-card h3{font-size:1.34rem;line-height:1.4;letter-spacing:-.02em;margin:0 0 19px}.card-inner{display:grid;grid-template-columns:1.12fr .88fr;gap:28px;align-items:start}.media{margin:0;min-width:0}.media video{display:block;width:100%;aspect-ratio:16/9;background:#0b1929;border-radius:3px;object-fit:contain}.media figcaption{font-size:.9rem;color:var(--muted);margin:9px 0 0}.media .fallback{font-size:.875rem;display:block;margin-top:4px}.details{margin:0}.details div{border-bottom:1px solid var(--line);padding:10px 0}.details div:first-child{padding-top:0}.details div:last-child{border:0;padding-bottom:0}.details dt{font-weight:750;color:var(--teal);margin-bottom:3px;font-size:.92rem}.details dd{margin:0;font-size:.96rem;line-height:1.65}.details .note{background:#f7e8d8;color:#693f27;padding:13px 15px;margin-top:6px;border-left:3px solid #a34f1c}.details .note dt{color:#8b481f}.footer{margin-top:45px;background:var(--navy);color:#bfd0db;padding:31px 0}.footer a{color:var(--accent)}.footer p{margin:5px 0;font-size:.9rem}.footer b{color:#fff}.footlinks{display:flex;gap:20px;flex-wrap:wrap;margin-top:12px}@media(max-width:800px){.wrap{padding:0 20px}.hero{grid-template-columns:1fr;gap:25px;padding:40px 0 33px}.hero-visual{max-width:680px}.results{gap:10px}.stat{padding:17px 13px}.card-inner{grid-template-columns:1fr;gap:20px}.video-card{padding:19px}.section{padding-top:40px}.nav a{padding:12px 11px}.hero p{font-size:1rem}}@media(max-width:530px){.results{grid-template-columns:1fr;gap:10px}.stat{padding:17px 20px}.hero h1{font-size:2rem}.hero-visual{padding:6px}.video-card h3{font-size:1.16rem}.wrap{padding:0 16px}.nav .wrap{padding:0 10px}.section h2{font-size:1.65rem}.hero .meta{font-size:.88rem}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<header><div class="wrap"><div class="hero"><div><div class="eyebrow">채성주 · 원광대학교 전자융합공학과</div><h1>ROS 2·강화학습 기반<br>H1 휴머노이드 프로젝트</h1><p>ROS 2 관절 제어부터 카메라 기반 목표 접근, 보상 설계 및 지형별 보행 검증까지. 실제 시뮬레이션 영상으로 개발 과정과 결과를 확인할 수 있습니다.</p><p class="meta">2026.09.15 – 2026.12.01 · 개인 프로젝트<br>Unitree H1 / H1_2 · ROS 2 · Gazebo · MuJoCo</p><a class="primary" href="#integration">프로젝트 영상 보기</a></div><figure class="hero-visual"><img src="https://dpqkstls123-prog.github.io/H1_Humanoid_Portfolio/p/w14_lapf.jpg" alt="MuJoCo H1_2 휴머노이드의 순환 코스 보행 시뮬레이션"><figcaption>지형별 보상 정책으로 52m 순환 코스 보행</figcaption></figure></div></div></header>
+<nav class="nav" aria-label="개발 단계"><div class="wrap"><a href="#integration">개발 환경과 자율 보행</a><a href="#evaluation">지형 학습과 문제 원인 분석</a><a href="#reward">진척 보상과 지형별 개선</a><a href="#course">모방 학습과 순환 코스 검증</a></div></nav><main class="wrap"><div class="results" aria-label="대표 성과"><div class="stat"><strong>4.5m → 1.18m</strong><b>카메라 기반 목표 접근</b><span>시연 1회, 낙상 없음</span></div><div class="stat"><strong>9.9 → 15.2회</strong><b>진척 보상에 따른 평균 통과 수</b><span>체크포인트 10개, 각 20회</span></div><div class="stat"><strong>52m · 10/10</strong><b>쉬움·기본 순환 코스 완주</b><span>시드 43 정책, 난이도별 각 5회</span></div></div>
+<section class="section" id="integration"><h2>개발 환경과 자율 보행</h2><p class="intro">ROS 2로 관절 제어를 확인하고, 카메라 판단을 공식 보행 정책과 연결했습니다.</p><div class="jump" aria-label="개발 환경과 자율 보행 영상 목록">
+<a href="#s6">Gazebo 관절 제어</a>
+<a href="#s10">Gemini Robotics-ER 기반 목표 접근</a>
+</div>
+<article class="video-card" id="s6"><h3>Gazebo 관절 제어</h3><div class="card-inner"><figure class="media"><video controls preload="none" playsinline poster="https://dpqkstls123-prog.github.io/H1_Humanoid_Portfolio/p/w04_s07_.jpg" src="https://dpqkstls123-prog.github.io/H1_Humanoid_Portfolio/v/w04_s07_.mp4" aria-label="Gazebo 관절 제어"></video><figcaption>ROS 2 토픽 명령으로 H1 관절 제어 · Gazebo Harmonic · 22초</figcaption><a class="fallback" href="https://dpqkstls123-prog.github.io/H1_Humanoid_Portfolio/v/w04_s07_.mp4" target="_blank" rel="noopener">영상 직접 열기</a></figure><dl class="details">
+<div><dt>개발 환경</dt><dd>Windows 11 · WSL2(Ubuntu 24.04) · ROS 2 Jazzy · Gazebo Harmonic · Unitree H1 모델</dd></div>
+<div><dt>명령 경로</dt><dd>ROS 2 토픽 → ros_gz_bridge → Gazebo 관절</dd></div>
+<div><dt>확인 결과</dt><dd>명령을 보낸 관절만 목표 각도로 움직였습니다.</dd></div>
+</dl></div></article>
+<article class="video-card" id="s10"><h3>Gemini Robotics-ER 기반 목표 접근</h3><div class="card-inner"><figure class="media"><video controls preload="none" playsinline poster="https://dpqkstls123-prog.github.io/H1_Humanoid_Portfolio/p/w10_s17_.jpg" src="https://dpqkstls123-prog.github.io/H1_Humanoid_Portfolio/v/w10_s17_.mp4" aria-label="Gemini Robotics-ER 기반 목표 접근"></video><figcaption>외부 시점(좌) · 로봇 머리 카메라(우) · 19초</figcaption><a class="fallback" href="https://dpqkstls123-prog.github.io/H1_Humanoid_Portfolio/v/w10_s17_.mp4" target="_blank" rel="noopener">영상 직접 열기</a></figure><dl class="details">
+<div><dt>목표 탐색</dt><dd>Gemini Robotics-ER이 카메라 영상에서 왼쪽 35°, 약 4.5m 떨어진 주황색 기둥을 확인합니다.</dd></div>
+<div><dt>보행</dt><dd>카메라 판단을 ROS 2 속도 명령으로 변환하고 Unitree 공식 보행 정책을 실행했습니다.</dd></div>
+<div><dt>시연 결과</dt><dd>사람의 조종 없이 목표까지 접근하여 1.18m 앞에서 정지했습니다. 시연 기준 24.4초, 낙상 0회.</dd></div>
+</dl></div></article>
+</section>
+<section class="section" id="evaluation"><h2>지형 학습과 문제 원인 분석</h2><p class="intro">학습 결과 자체뿐 아니라 시작 위치, 보상 구조, 체크포인트에 따른 차이를 확인했습니다.</p><div class="jump" aria-label="지형 학습과 문제 원인 분석 영상 목록">
+<a href="#s12">직접 수정한 정책의 12° 경사 시험</a>
+<a href="#x1">평가 시작 조건을 변경한 재시험</a>
+<a href="#s15">공식 지형 학습 환경 재현</a>
+<a href="#s16">학습 횟수에 따른 8° 경사 보행 비교</a>
+<a href="#x2">오래 학습해도 전진하지 않는 문제</a>
+</div>
+<article class="video-card" id="s12"><h3>직접 수정한 정책의 12° 경사 시험</h3><div class="card-inner"><figure class="media"><video controls preload="none" playsinline poster="https://dpqkstls123-prog.github.io/H1_Humanoid_Portfolio/p/w11_s07_.jpg" src="https://dpqkstls123-prog.github.io/H1_Humanoid_Portfolio/v/w11_s07_.mp4" aria-label="직접 수정한 정책의 12° 경사 시험"></video><figcaption>학습 전 보행 예제(좌) · 27관절 정책(우) · 10초</figcaption><a class="fallback" href="https://dpqkstls123-prog.github.io/H1_Humanoid_Portfolio/v/w11_s07_.mp4" target="_blank" rel="noopener">영상 직접 열기</a></figure><dl class="details">
+<div><dt>학습 전</dt><dd>기존 보행 예제는 2.9초에 넘어졌습니다.</dd></div>
+<div><dt>수정 정책</dt><dd>직접 보상을 수정해 학습한 27관절 정책도 등반하지 못하고 3.4m 밀려 내려왔습니다.</dd></div>
+<div><dt>문제</dt><dd>버티는 동작은 늘었으나 경사 등반에 실패해 평가 조건과 공식 학습 설정을 점검했습니다.</dd></div>
+</dl></div></article>
+<article class="video-card" id="x1"><h3>평가 시작 조건을 변경한 재시험</h3><div class="card-inner"><figure class="media"><video controls preload="none" playsinline poster="https://dpqkstls123-prog.github.io/H1_Humanoid_Portfolio/p/784b9a5a.jpg" src="https://dpqkstls123-prog.github.io/H1_Humanoid_Portfolio/v/784b9a5a.mp4" aria-label="평가 시작 조건을 변경한 재시험"></video><figcaption>평지 3m 접근 후 12° 경사 진입 · 기존 보행 예제(좌) · 27관절 정책(우) · 10초</figcaption><a class="fallback" href="https://dpqkstls123-prog.github.io/H1_Humanoid_Portfolio/v/784b9a5a.mp4" target="_blank" rel="noopener">영상 직접 열기</a></figure><dl class="details">
+<div><dt>변경 사항</dt><dd>경사 위에서 바로 시작하던 조건을 평지 3m를 걸어 경사로 진입하는 방식으로 변경했습니다.</dd></div>
+<div><dt>결과</dt><dd>기존 예제는 입구에서 정체했고, 27관절 정책은 경사 진입 후 약 6.8초에 넘어졌습니다.</dd></div>
+<div><dt>후속 조치</dt><dd>시작 조건의 영향을 분리하고 공식 학습 설정을 재현했습니다.</dd></div>
+</dl></div></article>
+<article class="video-card" id="s15"><h3>공식 지형 학습 환경 재현</h3><div class="card-inner"><figure class="media"><video controls preload="none" playsinline poster="https://dpqkstls123-prog.github.io/H1_Humanoid_Portfolio/p/7bc3829f.jpg" src="https://dpqkstls123-prog.github.io/H1_Humanoid_Portfolio/v/7bc3829f.mp4" aria-label="공식 지형 학습 환경 재현"></video><figcaption>학습 초기: 여러 지형에서 보행과 낙상을 반복하는 시뮬레이션</figcaption><a class="fallback" href="https://dpqkstls123-prog.github.io/H1_Humanoid_Portfolio/v/7bc3829f.mp4" target="_blank" rel="noopener">영상 직접 열기</a></figure><dl class="details">
+<div><dt>지형</dt><dd>계단·경사·거친 바닥·물결 지형을 10단계 난이도에 배치했습니다.</dd></div>
+<div><dt>커리큘럼</dt><dd>잘 걸으면 어려운 지형으로, 실패하면 쉬운 지형으로 이동합니다.</dd></div>
+<div><dt>학습 규모</dt><dd>1,024개 환경에서 40,000회 학습하여 공식 설정(4,096개 환경 × 10,001회)과 유사한 경험량을 확보했습니다.</dd></div>
+</dl></div></article>
+<article class="video-card" id="s16"><h3>학습 횟수에 따른 8° 경사 보행 비교</h3><div class="card-inner"><figure class="media"><video controls preload="none" playsinline poster="https://dpqkstls123-prog.github.io/H1_Humanoid_Portfolio/p/e93604c1.jpg" src="https://dpqkstls123-prog.github.io/H1_Humanoid_Portfolio/v/e93604c1.mp4" aria-label="학습 횟수에 따른 8° 경사 보행 비교"></video><figcaption>동일 학습의 1만·2만·3만·4만 회 체크포인트(왼쪽 위부터) · 0.5m/s 전진 명령 · 15초</figcaption><a class="fallback" href="https://dpqkstls123-prog.github.io/H1_Humanoid_Portfolio/v/e93604c1.mp4" target="_blank" rel="noopener">영상 직접 열기</a></figure><dl class="details">
+<div><dt>1만 회</dt><dd>경사 앞에서 거의 정지했습니다.</dd></div>
+<div><dt>2만·3만 회</dt><dd>경사를 꾸준히 등반했습니다.</dd></div>
+<div><dt>4만 회</dt><dd>무릎을 굽힌 채 제자리걸음을 했습니다.</dd></div>
+<div><dt>공통 관찰</dt><dd>모든 체크포인트에서 옆걸음이 확인되었습니다. 이후 선 추종 보상 도입의 근거가 되었습니다.</dd></div>
+</dl></div></article>
+<article class="video-card" id="x2"><h3>오래 학습해도 전진하지 않는 문제</h3><div class="card-inner"><figure class="media"><video controls preload="none" playsinline poster="https://dpqkstls123-prog.github.io/H1_Humanoid_Portfolio/p/584846c1.jpg" src="https://dpqkstls123-prog.github.io/H1_Humanoid_Portfolio/v/584846c1.mp4" aria-label="오래 학습해도 전진하지 않는 문제"></video><figcaption>12° 경사 · 4만 회(좌)와 1만 회(우) · 같은 시간·카메라 시점 · 10초</figcaption><a class="fallback" href="https://dpqkstls123-prog.github.io/H1_Humanoid_Portfolio/v/584846c1.mp4" target="_blank" rel="noopener">영상 직접 열기</a></figure><dl class="details">
+<div><dt>관찰</dt><dd>4만 회 정책은 경사 앞에서 제자리걸음을 하고 제대로 진입하지 못했습니다.</dd></div>
+<div><dt>보상 원인</dt><dd>명령 속도가 0.5m/s일 때 정지 상태에도 기존 속도 보상의 약 37%가 남습니다. 낙상 감점은 −200이므로 어려운 지형에서는 진행을 멈추는 행동이 유리할 수 있었습니다.</dd></div>
+</dl></div></article>
+</section>
+<section class="section" id="reward"><h2>진척 보상과 지형별 개선</h2><p class="intro">명령 방향으로 이동하도록 진척 보상을 추가하고, 같은 추가 학습 횟수를 적용한 대조군과 비교했습니다.</p><div class="jump" aria-label="진척 보상과 지형별 개선 영상 목록">
+<a href="#s22">12° 경사에서 진척 보상을 추가한 결과</a>
+<a href="#x3">동일 추가 학습을 통한 대조군 비교</a>
+<a href="#x4">상체 숙임과 선 추종 보상 비교</a>
+</div>
+<article class="video-card" id="s22"><h3>12° 경사에서 진척 보상을 추가한 결과</h3><div class="card-inner"><figure class="media"><video controls preload="none" playsinline poster="https://dpqkstls123-prog.github.io/H1_Humanoid_Portfolio/p/w12_s09_.jpg" src="https://dpqkstls123-prog.github.io/H1_Humanoid_Portfolio/v/w12_s09_.mp4" aria-label="12° 경사에서 진척 보상을 추가한 결과"></video><figcaption>진척 보상 37,000회(좌) · 공식 36,000회(우) · 동일 출발 조건 · 10초</figcaption><a class="fallback" href="https://dpqkstls123-prog.github.io/H1_Humanoid_Portfolio/v/w12_s09_.mp4" target="_blank" rel="noopener">영상 직접 열기</a></figure><dl class="details">
+<div><dt>진척 보상 정책</dt><dd>경사에 올라선 뒤 계속 전진합니다.</dd></div>
+<div><dt>기존 공식 정책</dt><dd>경사 입구에서 멈춘 후 뒤로 밀립니다.</dd></div>
+<div><dt>변경 사항</dt><dd>기존 공식 보상 16개를 유지하고 명령 방향으로의 전진 진척 보상 1개만 추가했습니다.</dd></div>
+</dl></div></article>
+<article class="video-card" id="x3"><h3>동일 추가 학습을 통한 대조군 비교</h3><div class="card-inner"><figure class="media"><video controls preload="none" playsinline poster="https://dpqkstls123-prog.github.io/H1_Humanoid_Portfolio/p/4a5e1603.jpg" src="https://dpqkstls123-prog.github.io/H1_Humanoid_Portfolio/v/4a5e1603.mp4" aria-label="동일 추가 학습을 통한 대조군 비교"></video><figcaption>12° 경사 · 진척 보상 37,000회(좌) · 대조군 최고 43,000회(우) · 10초</figcaption><a class="fallback" href="https://dpqkstls123-prog.github.io/H1_Humanoid_Portfolio/v/4a5e1603.mp4" target="_blank" rel="noopener">영상 직접 열기</a></figure><dl class="details">
+<div><dt>비교 설계</dt><dd>공식 36,000회 정책에서 두 실험을 시작했습니다. 각각 10,000회 추가 학습했으며 실험군에만 진척 보상을 더했습니다.</dd></div>
+<div><dt>통과 수</dt><dd>체크포인트 10개, 각 20회 시험에서 평균 통과 수는 9.9회 → 15.2회로 증가했습니다.</dd></div>
+<div><dt>영상 비교</dt><dd>대조군도 경사를 오르기 시작했지만, 이 영상의 진척 보상 정책은 더 빠르고 멀리 전진합니다. 평지 속도는 각각 0.52m/s(진척 보상)와 0.28m/s(대조군)입니다.</dd></div>
+<div class="note"><dt>낙상률의 해석</dt><dd>대조군은 낙상 감점을 피하려 지형 진입 또는 등반 도중 정지하는 경향을 보였습니다. 진척 보상을 추가하자 지형을 더 적극적으로 오르며 전체 시험 낙상 비율도 1.5% → 19%로 증가했습니다. 낙상률만으로 보행 안정성 개선 여부를 단정할 수 없으며, 서로 다른 시드에서 추가 검증이 필요합니다.</dd></div>
+</dl></div></article>
+<article class="video-card" id="x4"><h3>상체 숙임과 선 추종 보상 비교</h3><div class="card-inner"><figure class="media"><video controls preload="none" playsinline poster="https://dpqkstls123-prog.github.io/H1_Humanoid_Portfolio/p/w13_s12.jpg" src="https://dpqkstls123-prog.github.io/H1_Humanoid_Portfolio/v/w13_s12.mp4" aria-label="상체 숙임과 선 추종 보상 비교"></video><figcaption>12° 경사 · 기준 / 상체 숙임 / 선 추종(왼쪽부터) · 0.5m/s 전진 명령 · 각 실험의 최고 정책 · 10초</figcaption><a class="fallback" href="https://dpqkstls123-prog.github.io/H1_Humanoid_Portfolio/v/w13_s12.mp4" target="_blank" rel="noopener">영상 직접 열기</a></figure><dl class="details">
+<div><dt>기준 정책</dt><dd>10초 동안 3.22m 전진, 측면 이탈 1.11m.</dd></div>
+<div><dt>상체 숙임</dt><dd>3.91m 전진, 측면 이탈 1.42m.</dd></div>
+<div><dt>선 추종</dt><dd>4.13m 전진, 측면 이탈 0.57m로 이 비교에서 가장 멀리 이동했고 이탈도 가장 작았습니다.</dd></div>
+</dl></div></article>
+</section>
+<section class="section" id="course"><h2>모방 학습과 순환 코스 검증</h2><p class="intro">높은 계단은 별도의 사람 동작 모방 학습으로 접근하고, 지형별 보상은 순환 코스에서 평가했습니다.</p><div class="jump" aria-label="모방 학습과 순환 코스 검증 영상 목록">
+<a href="#s24">사람 동작을 모방한 높은 계단 오르기</a>
+<a href="#s27">52m 순환 코스 완주</a>
+<a href="#x5">순환 코스 전체 경로 — 상부 시점</a>
+<a href="#x6">도전 코스에서 10cm 계단 시도</a>
+</div>
+<article class="video-card" id="s24"><h3>사람 동작을 모방한 높은 계단 오르기</h3><div class="card-inner"><figure class="media"><video controls preload="none" playsinline poster="https://dpqkstls123-prog.github.io/H1_Humanoid_Portfolio/p/w13_m2_p.jpg" src="https://dpqkstls123-prog.github.io/H1_Humanoid_Portfolio/v/w13_m2_p.mp4" aria-label="사람 동작을 모방한 높은 계단 오르기"></video><figcaption>20.4cm 계단 4단 · 사람 동작을 변환한 기준(좌) · 학습 정책(우) · 10초</figcaption><a class="fallback" href="https://dpqkstls123-prog.github.io/H1_Humanoid_Portfolio/v/w13_m2_p.mp4" target="_blank" rel="noopener">영상 직접 열기</a></figure><dl class="details">
+<div><dt>모방 학습</dt><dd>AMASS(KIT)의 사람 계단 동작을 GMR을 이용해 H1_2의 27관절로 변환했습니다. 변환된 기준 동작을 재현하도록 별도의 모방 학습을 진행했습니다.</dd></div>
+<div><dt>결과</dt><dd>20.4cm 계단 4단을 7.4초에 올라 0.772m 상승했습니다.</dd></div>
+<div><dt>범위</dt><dd>높은 계단을 별도 조건에서 성공했지만, 순환 코스 보행 정책에는 결합하지 않았습니다.</dd></div>
+</dl></div></article>
+<article class="video-card" id="s27"><h3>52m 순환 코스 완주</h3><div class="card-inner"><figure class="media"><video controls preload="none" playsinline poster="https://dpqkstls123-prog.github.io/H1_Humanoid_Portfolio/p/w14_lapf.jpg" src="https://dpqkstls123-prog.github.io/H1_Humanoid_Portfolio/v/w14_lapf.mp4" aria-label="52m 순환 코스 완주"></video><figcaption>후방 시점 · 기본 코스(12° 경사 · 5cm 계단) · 122초 완주 · 4배속</figcaption><a class="fallback" href="https://dpqkstls123-prog.github.io/H1_Humanoid_Portfolio/v/w14_lapf.mp4" target="_blank" rel="noopener">영상 직접 열기</a></figure><dl class="details">
+<div><dt>정책</dt><dd>지형별 보상 정책(시드 43)을 적용했습니다.</dd></div>
+<div><dt>주행</dt><dd>노란 중심선을 추종하고 모서리에서 감속하여 12° 오르막·내리막 및 5cm 계단 6단을 낙상 없이 통과했습니다.</dd></div>
+<div><dt>이탈</dt><dd>중심선 평균 이탈은 0.20m였습니다.</dd></div>
+<div><dt>반복 평가</dt><dd>쉬움·기본 코스에서 각 5회, 총 10회 모두 완주했습니다.</dd></div>
+</dl></div></article>
+<article class="video-card" id="x5"><h3>순환 코스 전체 경로 — 상부 시점</h3><div class="card-inner"><figure class="media"><video controls preload="none" playsinline poster="https://dpqkstls123-prog.github.io/H1_Humanoid_Portfolio/p/w14_lapt.jpg" src="https://dpqkstls123-prog.github.io/H1_Humanoid_Portfolio/v/w14_lapt.mp4" aria-label="순환 코스 전체 경로 — 상부 시점"></video><figcaption>기본 코스 · 위 영상과 동일 시행 · 13m × 13m · 시계 방향 · 4배속</figcaption><a class="fallback" href="https://dpqkstls123-prog.github.io/H1_Humanoid_Portfolio/v/w14_lapt.mp4" target="_blank" rel="noopener">영상 직접 열기</a></figure><dl class="details">
+<div><dt>경로</dt><dd>평지 → 경사 오르막·내리막 → 평지 → 계단 오르막·내리막 → 평지.</dd></div>
+<div><dt>명령 속도</dt><dd>직선 0.5m/s, 모서리 근처 0.3m/s.</dd></div>
+<div><dt>결과</dt><dd>기본 코스 5회 모두 122~129초 내 한 바퀴를 완주했습니다.</dd></div>
+</dl></div></article>
+<article class="video-card" id="x6"><h3>도전 코스에서 10cm 계단 시도</h3><div class="card-inner"><figure class="media"><video controls preload="none" playsinline poster="https://dpqkstls123-prog.github.io/H1_Humanoid_Portfolio/p/w14_st10.jpg" src="https://dpqkstls123-prog.github.io/H1_Humanoid_Portfolio/v/w14_st10.mp4" aria-label="도전 코스에서 10cm 계단 시도"></video><figcaption>도전 코스(12° 경사 · 10cm 계단 6단) · 시드 43 · 1배속</figcaption><a class="fallback" href="https://dpqkstls123-prog.github.io/H1_Humanoid_Portfolio/v/w14_st10.mp4" target="_blank" rel="noopener">영상 직접 열기</a></figure><dl class="details">
+<div><dt>변화</dt><dd>이전 정책은 계단 앞에서 정지했지만 지형별 보상 정책은 등반을 시도했습니다.</dd></div>
+<div><dt>한계</dt><dd>하단 일부 계단을 오른 뒤 더 진행하지 못했습니다. 도전 코스 완주 0/5.</dd></div>
+<div><dt>후속 과제</dt><dd>별도 모방 학습 결과를 순환 코스 보행 정책에 결합하고 10cm 계단 완주 여부를 검증하는 일이 남았습니다.</dd></div>
+</dl></div></article>
+</section>
+</main><footer class="footer"><div class="wrap"><p><b>채성주 · H1 휴머노이드 프로젝트</b></p><p>모든 영상은 시뮬레이션 화면입니다. 모방 학습 동작 데이터: AMASS (KIT) · 지형 강화학습 환경: unitree_rl_mjlab (mjlab 1.2.0, MuJoCo Warp, rsl_rl PPO).</p><div class="footlinks"><a href="https://github.com/dpqkstls123-prog/H1_Humanoid_Portfolio/tree/main/code" target="_blank" rel="noopener">GitHub 실험·평가 코드</a><a href="https://github.com/dpqkstls123-prog/H1_Humanoid_Portfolio/tree/main/v" target="_blank" rel="noopener">GitHub 영상 파일</a></div></div></footer><script>document.querySelectorAll("video").forEach(video=>video.addEventListener("play",()=>document.querySelectorAll("video").forEach(other=>{if(other!==video)other.pause()})));</script></body></html>
