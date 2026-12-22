@@ -8,4 +8,6 @@
 - [reward_means.csv](reward_means.csv), [reward_check_metrics.jsonl](reward_check_metrics.jsonl): 100회 보상 점검 자료
 - [WEEKEND_SUMMARY.md](WEEKEND_SUMMARY.md), `weekend-T*/`: 후속 평가 보고서
 
-코스는 쉬움(8°/5cm), 기본(12°/5cm), 도전(12°/10cm)으로 구분합니다. 보존된 개별 T1/T4/T5 실험과 최종 발표의 seed 43 결과는 시험 조건 및 실행 시점이 다를 수 있으므로 하나의 결과로 합치지 않습니다. [코스 생성기와 MJCF](../../code/course/).
+코스는 쉬움(8°/5cm), 기본(12°/5cm), 도전(12°/10cm)으로 나뉩니다. 이 폴더의 T1/T4/T5 자료는 개발 중 개별 시험 결과로, 최종 발표의 seed 43 평가와 구분됩니다.
+
+[코스 생성 및 경로 추종](../../code/course/) · [최종 코스 시연](https://dpqkstls123-prog.github.io/H1_Humanoid_Portfolio/humanoid/#course)
