@@ -1,6 +1,6 @@
 # ROS 2 기반 휴머노이드 제어 및 시스템 연동
 
-이 문서는 당시 발표자료와 보존된 원본 코드·실험 보고서를 바탕으로 정리했습니다. [Gazebo launch 및 Gymnasium 환경 코드](../../code/ros2_gazebo/)와 [속도 명령 시험 보고서](../../results/ros2_cmd_vel/ROS2_SCRIPTED_RESULTS.md)를 별도로 제공합니다. 전체 ROS 2 작업공간을 제공하는 설치 가이드는 아니며, 결과는 모두 시뮬레이션에서 얻었습니다.
+ROS 2에서 H1/H1_2 모델의 관절 위치를 제어하고, MuJoCo 보행 정책에 속도 명령을 전달하기까지의 시스템 구성입니다. [Gazebo·Gymnasium 코드](../../code/ros2_gazebo/)와 [속도 명령 시험 보고서](../../results/ros2_cmd_vel/ROS2_SCRIPTED_RESULTS.md)를 함께 확인할 수 있습니다.
 
 [전체 프로젝트 README](../../README.md) · [시연 영상](https://dpqkstls123-prog.github.io/H1_Humanoid_Portfolio/humanoid/#integration)
 
@@ -35,14 +35,14 @@ flowchart LR
 | 시뮬레이터 제어 | Gazebo world reset 요청 및 정상 응답 확인 |
 | 학습 환경 | 관절 상태와 IMU를 관측값으로 수신하고 Action → State → Reset 반복 구조 확인 |
 
-당시 기록에 남은 관절 제어 명령:
+왼쪽 어깨 pitch 관절 위치 명령:
 
 ```bash
 ros2 topic pub --once /h1/left_shoulder_pitch_joint/cmd_pos \
   std_msgs/msg/Float64 "{data: 0.8}"
 ```
 
-0.7696rad는 해당 시험 화면의 상태 읽기 값이며, 반복 시험으로 얻은 제어 정밀도나 오차 사양은 아닙니다. [Gazebo 관절 제어 영상](https://dpqkstls123-prog.github.io/H1_Humanoid_Portfolio/humanoid/#s6)
+관절 위치 상태값 0.7696rad는 단일 확인 사례입니다. [Gazebo 관절 제어 영상](https://dpqkstls123-prog.github.io/H1_Humanoid_Portfolio/humanoid/#s6)
 
 ## 3. MuJoCo 전환과 ROS 2 속도 명령
 
@@ -67,7 +67,7 @@ flowchart LR
 | 제자리 회전 | 0.5rad/s | 114.6° | 101.0° |
 | 옆걸음 | 0.3m/s | 1.2m | 0.89m |
 
-전진·회전·옆걸음 방향에 맞춰 동작했으며 해당 시퀀스에서 낙상 0회였습니다. 당시 16초 구간별 명령 적용률·정지 잔류 변위·발 교대 횟수는 [실험 보고서](../../results/ros2_cmd_vel/ROS2_SCRIPTED_RESULTS.md)에 기록되어 있습니다. 목표 이동량과의 차이는 가속·정지 구간 등을 포함한 당시 측정값으로 남겼습니다. 제어 정밀도나 반복 성공률로 해석하지 않습니다.
+16초 동안 각 방향의 명령에 맞게 동작했으며 낙상은 없었습니다. 목표 이동량과 실제 이동량의 차이, 정지 명령 후 잔류 이동은 [실험 보고서](../../results/ros2_cmd_vel/ROS2_SCRIPTED_RESULTS.md)에 기록했습니다.
 
 ## 4. 가상 카메라와 Gemini Robotics-ER 연동
 
@@ -88,17 +88,9 @@ flowchart TD
 
 **시연 1회 결과:** 초기 거리 4.5m에서 1.18m까지 접근하여 정지했습니다(24.4초, 낙상 0회). 반복 시험에 따른 성공률은 측정하지 않았습니다. [목표 접근 영상](https://dpqkstls123-prog.github.io/H1_Humanoid_Portfolio/humanoid/#s10)
 
-## 5. 학습 단계와 구분해야 할 점
+## 후속 개발 과제
 
-위 자율 접근은 공식 평지 보행 정책을 사용한 별도 ROS 2 통합 시연입니다. 이후 만든 지형 적응 정책의 52m 코스 결과와 동일한 정책이거나, 최종 지형 정책에 Gemini를 통합해 검증한 결과를 의미하지 않습니다. 최종 지형 정책 기반 Gemini 연동은 준비까지 하였으나 실제 호출 시연을 완료하지 못했습니다.
+카메라 목표 접근은 공식 평지 보행 정책을 대상으로 시험했습니다. 최종 지형 적응 정책에 Gemini Robotics-ER을 연동하기 위한 준비는 진행했지만 실제 통합 시연까지 완료하지 못했습니다.
 
-코드 작성·수정은 AI 코딩 도구를 활용했고, 프로젝트 목표와 시험 조건, 평가 기준 및 결과 해석을 직접 결정했습니다.
-
-## 기록 근거
-
-- 3주차: Windows 11 기반 ROS 2 개발 환경 (토픽 통신 확인)
-- 4주차: H1 Gazebo 시뮬레이션 (작업공간, 브리지 및 관절 명령)
-- 7주차: 강화학습 환경 구축 (관절 명령·상태, Reset 및 Gymnasium 연동)
-- 10주차: 공식 보행 예제 적용과 Gemini 연동 (속도 명령 및 목표 접근)
-- 14주차: 순환 코스 (최종 지형 정책의 Gemini 호출 시연 미완료)
+[전체 개발 과정](../project_timeline.md)
 

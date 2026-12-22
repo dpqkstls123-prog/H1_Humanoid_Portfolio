@@ -1,6 +1,8 @@
-# 프로젝트 문서
+# 프로젝트 개발 문서
 
-- [개발 과정](project_timeline.md): 당시 진행 순서의 요약, 원시 로그와 구분.
-- [ROS 2 연동](ros2_integration/README.md): 개발 환경, 관절 명령, 속도 제어, 카메라 연동.
-- [학습 환경 이전](environment_migration/README.md): 보존된 이전 안내, 설정 및 검증 자료.
-- [원본 실험 보고서와 기록](../results/README.md): 단계별 실험 수치와 평가 조건.
+| 문서 | 내용 |
+|---|---|
+| [개발 과정](project_timeline.md) | 초기 ROS 2 환경 구성부터 보행·지형 학습과 최종 코스 평가까지 |
+| [ROS 2 연동](ros2_integration/README.md) | 관절 제어, 속도 명령, 가상 카메라의 시스템 구성 |
+| [학습 환경 이전](environment_migration/README.md) | GPU 환경 이전 방법과 검증 조건 |
+| [실험 결과](../results/README.md) | 단계별 실험 보고서 및 평가 수치 |
