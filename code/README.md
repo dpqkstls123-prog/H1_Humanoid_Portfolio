@@ -30,6 +30,10 @@ ROS 2 개발 환경과 관절·보행 명령 연동 과정은 [ROS 2 제어 연�
 | `imitation_learning/` | `analyze_stair_reference.py` | 사람 계단 동작(AMASS · KIT)에서 한 걸음을 잘라 무릎 · 고관절 · 상체 · 발 높이 기준 곡선을 만드는 분석 | 9 / 11페이지 (별도 계단 모방 학습 관련) |
 | `training_ops/` | `train_worker.py`, `monitor.py`, `training_config.py` | **무인 학습 운영.** 정해진 횟수까지 학습하고, 멈추면 마지막 체크포인트에서 이어서 돌리며, 디스크 공간과 설정 스냅샷을 관리합니다. `training_config.py`에서 진척 보상(가중치 0.5)을 공식 보상 16개에 더합니다. | 7–8 / 9–10페이지 (보상 설정·추가 학습), 운영 자동화는 PDF 미수록 |
 
+## 실험 환경 및 설정
+
+[공식·대조군·진척 보상 설정 3종](../configs/README.md)은 당시 이전 꾸러미에서 복구한 실제 `config_snapshot.json`입니다. [파라미터 비교표](../configs/params.csv), [참조 평가값](../results/environment_migration/home_reference.json) 및 [환경 이전 기록](../docs/environment_migration/README.md)을 함께 확인할 수 있습니다.
+
 ## 주요 결과
 
 | 항목 | 결과 |

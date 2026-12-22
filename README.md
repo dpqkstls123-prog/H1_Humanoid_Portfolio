@@ -13,7 +13,7 @@ ROS 2 기반 관절·보행 제어부터 카메라 기반 목표 접근, 강화�
 | Gazebo 관절 제어 | ROS 2 위치 명령 0.8 rad → 상태값 0.7696 rad (단일 확인 사례) | [초기 ROS 2 코드](code/ros2_gazebo/) |
 | 공식 평지 정책 /cmd_vel | 전진 1.653 m, 회전 101.0°, 옆걸음 0.893 m (각 4초, 16초 연속 시험 중 낙상 없음) | [당시 보고서](results/ros2_cmd_vel/ROS2_SCRIPTED_RESULTS.md) |
 | 카메라 기반 목표 접근 | 4.5 m → 1.18 m 접근 후 정지 (단일 시연, 24.4초) | [연동 설명](docs/ros2_integration/README.md#4-가상-카메라와-gemini-robotics-er-연동) |
-| 강화학습 보상 비교 | 진척 보상 추가, 대조군 비교 및 후속 보상 조합 평가 | [보상 실험](results/terrain_reward/) |
+| 강화학습 보상 비교 | 동일 시작 정책·1,024 환경에서 공식 보상 16개 vs 17개 (진척 보상 0.5), 후속 보상 조합 평가 | [실제 설정](configs/README.md) · [보상 실험](results/terrain_reward/) |
 | 계단 모방학습 | 평지·4단 계단 별도 정책의 검증, 지형 보행 RL과 구분 | [모방학습](results/imitation_learning/) |
 | 순환 코스 | 최종 발표상 seed 43 정책, 52 m 쉬움·기본 코스 각 5/5 완주 (도전 10cm 0/5) | [보존된 후속 실험 기록](results/circular_course/) |
 
@@ -30,6 +30,7 @@ ROS 2 기반 관절·보행 제어부터 카메라 기반 목표 접근, 강화�
 | [code/course/](code/course/) | 순환 코스 생성 코드와 MJCF 지형 |
 | [code/imitation_learning/](code/imitation_learning/) | 사람 계단 동작 기준 분석 코드 |
 | [code/training_ops/](code/training_ops/) | 학습 실행, 감시, 설정 및 GPU 검증 |
+| [configs/](configs/) | 공식 재현·대조군·진척 보상 실제 설정, 파라미터 비교 및 의존성 |
 | [results/](results/) | 보존된 보고서, CSV·JSON·JSONL 및 실험 설정 |
 | [humanoid/](humanoid/) · [p/](p/) · [v/](v/) | 영상 페이지, 미리보기 및 영상 |
 | [arm/](arm/) · [track/](track/) · [portfolio/](portfolio/) | 이전 PDF·영상 링크의 호환 경로 |

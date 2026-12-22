@@ -1,0 +1,3 @@
+1ccba7212967f600e0765511c9c43002603ed3d5dcd9b8a0d44aa439d4618e7d  checkpoints/official/model_36000.pt
+56ca4446a4f9ebbb3a94628ada63124c30ea14b25154a51ee4e0ad0fc177d381  checkpoints/progress/model_37000.pt
+38f279d6e602ad425476e94949f43325f9b857a0800246b2c6c3be185a2cdee0  checkpoints/control/model_43000.pt

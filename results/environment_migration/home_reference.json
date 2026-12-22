@@ -1,0 +1,29 @@
+{
+  "checkpoint": "checkpoints/progress/model_37000.pt",
+  "seed": 12345,
+  "absolute_tolerance": 1e-06,
+  "results": {
+    "flat": {
+      "metric": 0.5200348741929367,
+      "duration_s": 10.0,
+      "fell": false,
+      "passed": true,
+      "slope_entered": null,
+      "actual_completed_updates": 37001,
+      "checkpoint_sha256": "56ca4446a4f9ebbb3a94628ada63124c30ea14b25154a51ee4e0ad0fc177d381",
+      "initial_qpos_sha256": "4df7e1adef8c2aafab96f087c8e33fc37e91331671ce02cac7b27fb97f94ca1c",
+      "initial_noise_rng_after_obs_sha256": "4256485221a65716fdb1a2b25eb4560e1dc846b32dcc9334f8ad03d802266e46"
+    },
+    "slope12": {
+      "metric": 4.825255886344616,
+      "duration_s": 30.0,
+      "fell": false,
+      "passed": true,
+      "slope_entered": true,
+      "actual_completed_updates": 37001,
+      "checkpoint_sha256": "56ca4446a4f9ebbb3a94628ada63124c30ea14b25154a51ee4e0ad0fc177d381",
+      "initial_qpos_sha256": "4df7e1adef8c2aafab96f087c8e33fc37e91331671ce02cac7b27fb97f94ca1c",
+      "initial_noise_rng_after_obs_sha256": "4256485221a65716fdb1a2b25eb4560e1dc846b32dcc9334f8ad03d802266e46"
+    }
+  }
+}
