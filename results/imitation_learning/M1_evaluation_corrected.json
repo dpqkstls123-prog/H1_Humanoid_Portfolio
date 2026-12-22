@@ -1,0 +1,13 @@
+{
+  "checkpoint": "/home/USER/h1_transfer/run-M1/attempt-0001/model_36968.pt",
+  "joint_mae_rad": 0.06038269774327355,
+  "body_position_error_m": 0.07202903700451697,
+  "finished": true,
+  "ascent_m": 0.0014492273330688477,
+  "fall_time_s": null,
+  "termination_terms": [],
+  "steps": 310,
+  "stale_ee_term": true,
+  "refreshed_ee_term": false,
+  "initialization_target_change_m": 1.538069486618042
+}

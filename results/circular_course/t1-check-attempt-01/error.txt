@@ -1,0 +1,27 @@
+Traceback (most recent call last):
+  File "/home/USER/h1_transfer/unitree_rl_mjlab/migration/train_worker.py", line 120, in <module>
+    try:official.run_train('Unitree-H1_2-Rough',cfg,OUT)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/USER/h1_transfer/unitree_rl_mjlab/scripts/train.py", line 92, in run_train
+    env = ManagerBasedRlEnv(
+          ^^^^^^^^^^^^^^^^^^
+  File "/home/USER/h1_transfer/.venv/lib/python3.11/site-packages/mjlab/envs/manager_based_rl_env.py", line 220, in __init__
+    self.load_managers()
+  File "/home/USER/h1_transfer/.venv/lib/python3.11/site-packages/mjlab/envs/manager_based_rl_env.py", line 298, in load_managers
+    self.reward_manager = RewardManager(
+                          ^^^^^^^^^^^^^^
+  File "/home/USER/h1_transfer/.venv/lib/python3.11/site-packages/mjlab/managers/reward_manager.py", line 65, in __init__
+    super().__init__(env=env)
+  File "/home/USER/h1_transfer/.venv/lib/python3.11/site-packages/mjlab/managers/manager_base.py", line 100, in __init__
+    self._prepare_terms()
+  File "/home/USER/h1_transfer/.venv/lib/python3.11/site-packages/mjlab/managers/reward_manager.py", line 149, in _prepare_terms
+    self._resolve_common_term_cfg(term_name, term_cfg)
+  File "/home/USER/h1_transfer/.venv/lib/python3.11/site-packages/mjlab/managers/manager_base.py", line 137, in _resolve_common_term_cfg
+    value.resolve(self._env.scene)
+  File "/home/USER/h1_transfer/.venv/lib/python3.11/site-packages/mjlab/managers/scene_entity_config.py", line 141, in resolve
+    self._resolve_field(entity, config)
+  File "/home/USER/h1_transfer/.venv/lib/python3.11/site-packages/mjlab/managers/scene_entity_config.py", line 173, in _resolve_field
+    self._validate_consistency(
+  File "/home/USER/h1_transfer/.venv/lib/python3.11/site-packages/mjlab/managers/scene_entity_config.py", line 208, in _validate_consistency
+    raise ValueError(
+ValueError: Inconsistent body names and indices. Names ('torso_link',) resolved to indices [13], but indices [13] (mapping to names ['torso_link']) were provided.

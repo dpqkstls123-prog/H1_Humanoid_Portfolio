@@ -1,0 +1,102 @@
+file,archive,source_sha256,note
+code/ros2_gazebo/launch/h1_gazebo_sim.launch.py.txt,ROS2_Gazebo_기초자료 / h1_gazebo_sim.launch.py,9607967636925ae41ea10b5b0dd1a732143369a64c826972041193fcaa959dff,원본과 동일
+code/ros2_gazebo/launch/h1_gazebo_sim_fixed.launch.py,ROS2_Gazebo_기초자료 / h1_gazebo_sim_fixed.launch.py,eca46e777cd60624ce8a9a2bc94a5eb21017a499d7a2557f7e47ca0a1690833f,원본과 동일
+code/ros2_gazebo/gymnasium/h1_rl_env.py,외란_전신제어_진행보고서 / h1_rl_env.py,5c01efe919a69dd44a5514b6d028607b0ba1c1b120dd2b3c8a447d8bd2840834,원본과 동일
+code/ros2_gazebo/gymnasium/h1_rl_env_quiet_v2.py,외란_전신제어_진행보고서 / h1_rl_env_quiet_v2.py,85659f8c1d2dbcee2c72393b4bba2f1436f7270e64e52c619a895ac7c33ff84d,원본과 동일
+results/gazebo_ppo/walking_stability_interim.md,외란_전신제어_진행보고서 / 보행_안정화_중간보고.md,10e7d8c13c24b4058e19b88ca4d36940aeec5fe2a2e104fca8b7e2418259c37d,원본과 동일
+results/gazebo_ppo/v5_final_report.md,외란_전신제어_진행보고서 / 결과보고.md,3a44e4b435e28b56aa1bdb99d04e8302378d72e035d2f740ba13ff610be77bfd,원본과 동일
+results/ros2_cmd_vel/ROS2_SCRIPTED_RESULTS.md,다중AI_MuJoCo_최종자료 / ROS2_SCRIPTED_RESULTS.md,ce66b9db0c4b7f650cccdfd626ff93ebb8b762cd3e8e86136d5375aab2bcb9f2,공개용 개인정보·로컬 경로 정리 또는 인코딩 정규화
+code/evaluation/render.py,04_작업_스크립트_빌더.zip / code/tr/h1_transfer/unitree_rl_mjlab/migration/render.py,6089ca926b84eedb889e8311c4e029300881fd1373ef5e588d39e5e68bd20915,원본과 동일
+code/training_ops/gpu_smoke.py,04_작업_스크립트_빌더.zip / code/tr/h1_transfer/unitree_rl_mjlab/migration/gpu_smoke.py,cf0d4a0537a3dec02431c5ecf1442432a4d308c52b4112b45aa69c40206e6d47,원본과 동일
+results/terrain_reward/check_1123/CHECK_REPORT.md,h1_results__1_.zip / check_1123/CHECK_REPORT.md,9338ee956aed8e03647b15b25ff9a86f64c6db5564a618bf12d920fcd1614f7a,원본과 동일
+results/terrain_reward/check_1123/E_torso_pitch_slope12.csv,h1_results__1_.zip / check_1123/E_torso_pitch_slope12.csv,6e7ceaef72308b16568cb9ab0936ba4027a89d94c1c5280fe9d3b8ceecab3ca5,공개용 개인정보·로컬 경로 정리 또는 인코딩 정규화
+results/terrain_reward/check_1123/reward_means.csv,h1_results__1_.zip / check_1123/reward_means.csv,fbf0c9fc0f37840ea1d03e6f04d42c37bfafe9dca21d9b798314b9942f482ba4,공개용 개인정보·로컬 경로 정리 또는 인코딩 정규화
+results/terrain_reward/check_1123/stride_ratios.csv,h1_results__1_.zip / check_1123/stride_ratios.csv,1a805c10d3d53e1d57b563892413a015f962ec69dbc8a21fc56dc35bd15ab4bb,공개용 개인정보·로컬 경로 정리 또는 인코딩 정규화
+results/circular_course/baseline_segments.csv,h1_results__1_.zip / course_1126/baseline_segments.csv,7918d0318f25617886d10fe84e98b2c2f8287703d4a69bbe5fba5070b869d4b8,공개용 개인정보·로컬 경로 정리 또는 인코딩 정규화
+results/circular_course/baseline_summary.csv,h1_results__1_.zip / course_1126/baseline_summary.csv,d4923799ea81a6251f044e8e399e4e39ce0275ad61e451781d270d6adf4d8b60,공개용 개인정보·로컬 경로 정리 또는 인코딩 정규화
+results/circular_course/baseline_trials.csv,h1_results__1_.zip / course_1126/baseline_trials.csv,c5c4788936d0be202c9a254997f0da8d5d1e718c4758606e57a667c9fde65d13,공개용 개인정보·로컬 경로 정리 또는 인코딩 정규화
+results/circular_course/CHECK_REPORT.md,h1_results__1_.zip / course_1126/CHECK_REPORT.md,40bc7e2a5a258a7646a3cac87430bc7f1e507e88ef6aa97b5cec21c41d9eafc1,원본과 동일
+code/course/scenes/course_challenge.xml,h1_results__1_.zip / course_1126/course_challenge.xml,0fbc03280d5dbe4c2574e54d003ae93b894bd437a64d951798e645807e39ad40,원본과 동일
+code/course/scenes/course_easy.xml,h1_results__1_.zip / course_1126/course_easy.xml,83d7a0d24b7c3c208f1d699af2ee35cbf136788d7184fc905c9951f6afcd488a,원본과 동일
+code/course/scenes/course_main.xml,h1_results__1_.zip / course_1126/course_main.xml,29c673422fc35cd46a369aa63bc78c0e5632d2028c9aefceea63a201a578c5d0,원본과 동일
+results/circular_course/COURSE_REPORT.md,h1_results__1_.zip / course_1126/COURSE_REPORT.md,4ed71d54aee3ed5fe319254e583f24954531cbbf90d231d7a9f8997172c0955a,원본과 동일
+results/circular_course/QUEUE_STATUS.md,h1_results__1_.zip / course_1126/QUEUE_STATUS.md,7a39231dbcc3837f5feb225e04d8b770caa7ea8337e98a5aff6717e340d679f5,공개용 개인정보·로컬 경로 정리 또는 인코딩 정규화
+results/circular_course/reward_check_metrics.jsonl,h1_results__1_.zip / course_1126/reward_check_metrics.jsonl,33a3d61bec83309bf950a5d80f9e15964a49f3854f05da95aa06dac52d3185e0,원본과 동일
+results/circular_course/reward_means.csv,h1_results__1_.zip / course_1126/reward_means.csv,c549000e849d82eb95c1be8d8d0300e8ab139fce0c75c2fe6b5e1a592c900d6d,공개용 개인정보·로컬 경로 정리 또는 인코딩 정규화
+results/circular_course/stair_reference.csv,h1_results__1_.zip / course_1126/stair_reference.csv,7239482c6e6de471c8c6f874187bf94f2e92acda7f2a2c3f814673ad43525fb7,원본과 동일
+results/circular_course/t1-check-attempt-01/config_snapshot.json,h1_results__1_.zip / course_1126/t1-check-attempt-01/config_snapshot.json,a75b621a0eb323469d40f6eeee49e654a3d34502e8039057862dacb2bc754df6,공개용 개인정보·로컬 경로 정리 또는 인코딩 정규화
+results/circular_course/t1-check-attempt-01/error.txt,h1_results__1_.zip / course_1126/t1-check-attempt-01/error.txt,77a99fd4879c101aaf58694d306eb4f6b603d931e5cedfc12e815af3b163aad2,공개용 개인정보·로컬 경로 정리 또는 인코딩 정규화
+results/circular_course/t1-check-attempt-02/config_snapshot.json,h1_results__1_.zip / course_1126/t1-check-attempt-02/config_snapshot.json,a75b621a0eb323469d40f6eeee49e654a3d34502e8039057862dacb2bc754df6,공개용 개인정보·로컬 경로 정리 또는 인코딩 정규화
+results/circular_course/t1-check-attempt-02/last_checkpoint.json,h1_results__1_.zip / course_1126/t1-check-attempt-02/last_checkpoint.json,647ac9d29072feda077ef107a9e91e2b172a9bb7f123d85ea8d321382bcf6455,공개용 개인정보·로컬 경로 정리 또는 인코딩 정규화
+results/circular_course/t1-check-attempt-02/metrics.jsonl,h1_results__1_.zip / course_1126/t1-check-attempt-02/metrics.jsonl,31ce79370a900897030085f66145811d0ccd9077dfc7663d60aefe1bc5c0a11e,원본과 동일
+results/circular_course/t1-check-attempt-02/params/agent.yaml,h1_results__1_.zip / course_1126/t1-check-attempt-02/params/agent.yaml,23f49e458d9367b5d7ac7a94e5c30ea4c4594e86dbe00b213f4dcd5b2c7333f1,원본과 동일
+results/circular_course/t1-check-attempt-02/progress.json,h1_results__1_.zip / course_1126/t1-check-attempt-02/progress.json,cea5b5d7ad378ad910140bfd1b50cb93d38537d7173572194e1634421bdb06dc,원본과 동일
+results/circular_course/t1-check-attempt-02/restore_validation.json,h1_results__1_.zip / course_1126/t1-check-attempt-02/restore_validation.json,1e8ce5558a42c8b41ee41ecce78464cef0c9390cbbc9fd6f4adc1b178078bfc7,공개용 개인정보·로컬 경로 정리 또는 인코딩 정규화
+results/circular_course/t1-check-attempt-02/stopped.json,h1_results__1_.zip / course_1126/t1-check-attempt-02/stopped.json,cea5b5d7ad378ad910140bfd1b50cb93d38537d7173572194e1634421bdb06dc,원본과 동일
+results/circular_course/t1-check-attempt-03/config_snapshot.json,h1_results__1_.zip / course_1126/t1-check-attempt-03/config_snapshot.json,a75b621a0eb323469d40f6eeee49e654a3d34502e8039057862dacb2bc754df6,공개용 개인정보·로컬 경로 정리 또는 인코딩 정규화
+results/circular_course/t1-check-attempt-03/last_checkpoint.json,h1_results__1_.zip / course_1126/t1-check-attempt-03/last_checkpoint.json,25ab53d61ac0d3d4e702e43fa38cb8e9e9533e141d803a1e3dd32a5f48c09e08,공개용 개인정보·로컬 경로 정리 또는 인코딩 정규화
+results/circular_course/t1-check-attempt-03/metrics.jsonl,h1_results__1_.zip / course_1126/t1-check-attempt-03/metrics.jsonl,33a3d61bec83309bf950a5d80f9e15964a49f3854f05da95aa06dac52d3185e0,원본과 동일
+results/circular_course/t1-check-attempt-03/params/agent.yaml,h1_results__1_.zip / course_1126/t1-check-attempt-03/params/agent.yaml,23f49e458d9367b5d7ac7a94e5c30ea4c4594e86dbe00b213f4dcd5b2c7333f1,원본과 동일
+results/circular_course/t1-check-attempt-03/progress.json,h1_results__1_.zip / course_1126/t1-check-attempt-03/progress.json,38e266f3c903fa26ff69265cc2575c96d903fc1c792c44a2e663df6fd79eb8a3,원본과 동일
+results/circular_course/t1-check-attempt-03/restore_validation.json,h1_results__1_.zip / course_1126/t1-check-attempt-03/restore_validation.json,1e8ce5558a42c8b41ee41ecce78464cef0c9390cbbc9fd6f4adc1b178078bfc7,공개용 개인정보·로컬 경로 정리 또는 인코딩 정규화
+results/circular_course/t1-check-attempt-03/t1_weights.json,h1_results__1_.zip / course_1126/t1-check-attempt-03/t1_weights.json,44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a,원본과 동일
+results/circular_course/T1_evaluation_summary.json,h1_results__1_.zip / course_1126/T1_evaluation_summary.json,509489719658a3a9440d32dd79f7db7ce61795a4435b11686a01c095da4e99dd,원본과 동일
+results/circular_course/t1_journal_last50.txt,h1_results__1_.zip / course_1126/t1_journal_last50.txt,47ac4795ca652d0477d9f5337a8cba90ef767efd3981d8b3389ccbe234605fff,공개용 개인정보·로컬 경로 정리 또는 인코딩 정규화
+results/circular_course/t1_segments.csv,h1_results__1_.zip / course_1126/t1_segments.csv,34709ce4b5e624a5b49633af5602a9b43afe17dc11c828948951a8cbfa3881ae,공개용 개인정보·로컬 경로 정리 또는 인코딩 정규화
+results/circular_course/T1_selection.json,h1_results__1_.zip / course_1126/T1_selection.json,626d0b13982c492287545eadb8fe590b591fe5880e7035ead2e003efbf8000f6,공개용 개인정보·로컬 경로 정리 또는 인코딩 정규화
+results/circular_course/t1_summary.csv,h1_results__1_.zip / course_1126/t1_summary.csv,19a8b0c3d8780dd6b6835f2c5d43f13b82b855d0db3c95bb71242de8f116fe54,공개용 개인정보·로컬 경로 정리 또는 인코딩 정규화
+results/circular_course/t1_trials.csv,h1_results__1_.zip / course_1126/t1_trials.csv,b037da5b08c176e10664ab19260ff5325019065376bddfe520b48a0f01f6910b,공개용 개인정보·로컬 경로 정리 또는 인코딩 정규화
+results/circular_course/t2-config/config_snapshot.json,h1_results__1_.zip / course_1126/t2-config/config_snapshot.json,2b9b6095ade7f5040561486541960923aacd4f8560aff9ecf60bc92c700c8c77,공개용 개인정보·로컬 경로 정리 또는 인코딩 정규화
+results/circular_course/T4_evaluation_summary.json,h1_results__1_.zip / course_1126/T4_evaluation_summary.json,042962c4f6ca47b5d3c048c0274081c76a13768b270d7327d59d0a570dfdc5f6,원본과 동일
+results/circular_course/t4_segments.csv,h1_results__1_.zip / course_1126/t4_segments.csv,d31208894d3959ff2f20162c92a4b0a9bea024c1192f22bceba08c2eefd0d967,공개용 개인정보·로컬 경로 정리 또는 인코딩 정규화
+results/circular_course/T4_selection.json,h1_results__1_.zip / course_1126/T4_selection.json,6f3391a64d2c5c7097172cb619198555ac8b311df323977f44becce74defefe5,공개용 개인정보·로컬 경로 정리 또는 인코딩 정규화
+results/circular_course/t4_summary.csv,h1_results__1_.zip / course_1126/t4_summary.csv,69bf0fcb85358e1bf7353a1b9ffcbb6594d1f6ac4e4b1fe845c684d70a4b239c,공개용 개인정보·로컬 경로 정리 또는 인코딩 정규화
+results/circular_course/t4_trials.csv,h1_results__1_.zip / course_1126/t4_trials.csv,9eb448414196416cade4a93364b36e2e718514d9b11367638eb0879061bd939e,공개용 개인정보·로컬 경로 정리 또는 인코딩 정규화
+results/circular_course/t5_checkpoint_scores.csv,h1_results__1_.zip / course_1126/t5_checkpoint_scores.csv,25c7a65425be5dace83071490a07c463e104be4d84e22166f742b748adafe824,공개용 개인정보·로컬 경로 정리 또는 인코딩 정규화
+results/circular_course/t5_segments.csv,h1_results__1_.zip / course_1126/t5_segments.csv,a9266dac5717394779b53956692b0b0be4f0d975fbaf8e81f217626f6b8bed16,공개용 개인정보·로컬 경로 정리 또는 인코딩 정규화
+results/circular_course/T5_selection.json,h1_results__1_.zip / course_1126/T5_selection.json,43c82ed667960e2c4ef974d67d989384d5bba7fdd5ad6802d158017ce9fe6b2a,공개용 개인정보·로컬 경로 정리 또는 인코딩 정규화
+results/circular_course/t5_summary.csv,h1_results__1_.zip / course_1126/t5_summary.csv,bb868a169e9f87592bc7c713341b39e224274e763d2e1052a19bef13a7302fde,공개용 개인정보·로컬 경로 정리 또는 인코딩 정규화
+results/circular_course/t5_trials.csv,h1_results__1_.zip / course_1126/t5_trials.csv,02d9aaa99ca8f6002ead68eb83789178e063202f8dd7544290e7507c0bffba38,공개용 개인정보·로컬 경로 정리 또는 인코딩 정규화
+results/circular_course/weekend-T1/REPORT_T1.md,h1_results__1_.zip / course_1126/weekend-T1/REPORT_T1.md,97bdab376e343e6a4f28e7873d74856c6defb6d0b60f815e9374c2c89474e50c,원본과 동일
+results/circular_course/weekend-T4/REPORT_T4.md,h1_results__1_.zip / course_1126/weekend-T4/REPORT_T4.md,6ccdafcaa7d517226b2114cdb723f44ecff411c05265bc6e2c34ff55817f49b5,원본과 동일
+results/circular_course/WEEKEND_SUMMARY.md,h1_results__1_.zip / course_1126/WEEKEND_SUMMARY.md,1f95af02803074553099f3e11a6120d80a6ee0f05cd9fd94130472c37aaa8bbb,공개용 개인정보·로컬 경로 정리 또는 인코딩 정규화
+results/imitation_learning/contact_geometry.json,h1_results__1_.zip / mimic/contact_geometry.json,ae05b43c4ab25cdd309e6be0d8896c92b4e467bc6ada37a6712c20deafb48ec0,원본과 동일
+results/imitation_learning/M1_evaluation.json,h1_results__1_.zip / mimic/M1_evaluation.json,ae6e6e6f282d6ac954059389f0764d90b757b8e8f1cb62f8461bbcdd49423161,원본과 동일
+results/imitation_learning/M1_evaluation_corrected.json,h1_results__1_.zip / mimic/M1_evaluation_corrected.json,d47bccba51d3e1ea83ca3d39114e4b26a1a381dc1011e85e5aa41da7f259f5c4,공개용 개인정보·로컬 경로 정리 또는 인코딩 정규화
+results/imitation_learning/M2_evaluation.json,h1_results__1_.zip / mimic/M2_evaluation.json,13b4e82e28bf89d45b4ac0dd07334dbb6d46fc98388986a959a4ed221c6bdede,원본과 동일
+results/imitation_learning/M2_evaluation_corrected.json,h1_results__1_.zip / mimic/M2_evaluation_corrected.json,566804dac72bdbd17ad006954cb5a62e5d105ee2ce5daa745ffc22802cca735f,공개용 개인정보·로컬 경로 정리 또는 인코딩 정규화
+results/imitation_learning/MIMIC_REPORT.md,h1_results__1_.zip / mimic/MIMIC_REPORT.md,67f2e915100bddad9fc3f7a709e0cb9d513ceb64d8daf0f2488c07610d3e6148,원본과 동일
+results/imitation_learning/terrain.csv,h1_results__1_.zip / mimic/terrain.csv,2e09a687f07770070087313030cc5556ec741b0c3e0a31b9c2ae31d04cea896f,원본과 동일
+results/terrain_reward/night_1123/run-G/REPORT_G.md,h1_results__1_.zip / night_1123/run-G/REPORT_G.md,5fadf6f0828ad3779030b41a97b6b487a68e003b560afdda08f0e33d5d42c6e7,원본과 동일
+results/terrain_reward/night_1123/run-H/REPORT_H.md,h1_results__1_.zip / night_1123/run-H/REPORT_H.md,1efd5786765b3b9cf17be9673b4cd8ef7c9b1af3f3916d98399bd770fe57952d,원본과 동일
+results/terrain_reward/night_1123/run-I/REPORT_I.md,h1_results__1_.zip / night_1123/run-I/REPORT_I.md,85b895666d751b5caf4fd7fc4d6d0e5c0ec43c8278dbb7d860c10361af197e0a,원본과 동일
+results/terrain_reward/night_1123/slope12_D_G_I.json,h1_results__1_.zip / night_1123/slope12_D_G_I.json,45293203f9092213e149d0def9267c9569bbf537ac42f6af62fce43b5e201c9d,공개용 개인정보·로컬 경로 정리 또는 인코딩 정규화
+results/terrain_reward/night_1123/slope8_D_H_I.json,h1_results__1_.zip / night_1123/slope8_D_H_I.json,c89b99c3be82da7f5cf286a017a6e082cc3f9af7b9e750ab2cf1d654f0a37756,공개용 개인정보·로컬 경로 정리 또는 인코딩 정규화
+results/terrain_reward/night_1123/SUMMARY.md,h1_results__1_.zip / night_1123/SUMMARY.md,079d17e9aa418fd4360ae829f8195a3f9844efc88acb9df225e460f1a9d10569,원본과 동일
+results/terrain_reward/run-A/REPORT_A.md,h1_results__1_.zip / run-A/REPORT_A.md,a85f675785cf0f3e18ed62026e3316d04f0a49e1c7148ea3e7319ee3a112e46b,원본과 동일
+results/terrain_reward/run-A2/REPORT_A2.md,h1_results__1_.zip / run-A2/REPORT_A2.md,8702b816d9a4a1dc827b80097b0e8ba27d9e4d8690ce0abae1c159fedb2f9c86,원본과 동일
+results/terrain_reward/run-A2_skipped/CHECK_100.md,h1_results__1_.zip / run-A2_skipped/CHECK_100.md,88650ce18310e212531eb4b19f271a570bc778f21430b793b2953c087128fef1,원본과 동일
+results/terrain_reward/run-A2_skipped/REPORT_A2_skipped.md,h1_results__1_.zip / run-A2_skipped/REPORT_A2_skipped.md,35b74b516c234e2648a4249b02cd235d511accdd5dbde5e34add4b9a3562b7b0,원본과 동일
+results/terrain_reward/run-A3/REPORT_A3.md,h1_results__1_.zip / run-A3/REPORT_A3.md,6c517e4a073df5968f1a31274c808837cab8a6bda52e8653caaf744c121ef159,원본과 동일
+results/terrain_reward/run-A3_skipped/CHECK_100.md,h1_results__1_.zip / run-A3_skipped/CHECK_100.md,b77b5f0792610a05729525a74611cc5feed837da9e9fde8733bc401a13e8e873,원본과 동일
+results/terrain_reward/run-A3_skipped/REPORT_A3_skipped.md,h1_results__1_.zip / run-A3_skipped/REPORT_A3_skipped.md,fc1fa7cd17609102e4c7f46a7bf23243f3d6370cd11478c9cd7c573cbfcc6bb4,원본과 동일
+results/terrain_reward/run-A_skipped/CHECK_100.md,h1_results__1_.zip / run-A_skipped/CHECK_100.md,4868ee29182adaed553697b6810bc0e04e98ce4f064321ffc7665405269524e0,원본과 동일
+results/terrain_reward/run-A_skipped/REPORT_A_skipped.md,h1_results__1_.zip / run-A_skipped/REPORT_A_skipped.md,42512442c8ffa80621f3ed2ce98141a3a20dc9dc7de7db82e2102b9ea9f57a73,원본과 동일
+results/terrain_reward/run-B/REPORT_B.md,h1_results__1_.zip / run-B/REPORT_B.md,daf0a72a40a0fa82860155a1a9ff2f716cb59a8da570852670d37d1f6e9c108e,원본과 동일
+results/terrain_reward/run-B_skipped/CHECK_100.md,h1_results__1_.zip / run-B_skipped/CHECK_100.md,9265b574e9301b943ad35b4d12987f170542993613ba2209c63d2250c80bc00c,원본과 동일
+results/terrain_reward/run-B_skipped/REPORT_B_skipped.md,h1_results__1_.zip / run-B_skipped/REPORT_B_skipped.md,5caee3a86ca1b71ea2b098e442bd41a437e5cd43c5dfbd349b19dfe73cda9b83,원본과 동일
+results/terrain_reward/run-C/REPORT_C.md,h1_results__1_.zip / run-C/REPORT_C.md,ac992ef521be8c503a56b700f4f07319b4394bb734a7e640484b8d12d0d529ac,원본과 동일
+results/terrain_reward/run-C_skipped/CHECK_100.md,h1_results__1_.zip / run-C_skipped/CHECK_100.md,37ad489ab8f26d7c6d6604e087a0219dfa2a0a2f7fa378c5b18dd984d2e64e8b,원본과 동일
+results/terrain_reward/run-C_skipped/REPORT_C_skipped.md,h1_results__1_.zip / run-C_skipped/REPORT_C_skipped.md,de5eaa611a2ee3b6bcced7b5b756413f853b8e9ccaf6da263f21b554bb0d713f,원본과 동일
+results/terrain_reward/run-D/REPORT_D.md,h1_results__1_.zip / run-D/REPORT_D.md,d872f3c5b68e899759e36c96eab0993d14811c4f39aa83d4cc4404081cd38487,원본과 동일
+results/terrain_reward/run-D_skipped/CHECK_100.md,h1_results__1_.zip / run-D_skipped/CHECK_100.md,bead032cf2ae34fbd3bfb22de09c919885ce1467e1762585ca5320caf39bf679,원본과 동일
+results/terrain_reward/run-D_skipped/REPORT_D_skipped.md,h1_results__1_.zip / run-D_skipped/REPORT_D_skipped.md,62a78b24865f6f5e5e10fa1aac804d2ac1faeef231858d4c02d78140190c0325,원본과 동일
+results/terrain_reward/run-E/REPORT_E.md,h1_results__1_.zip / run-E/REPORT_E.md,c670c68c9fd4b21e5a2d0fe83379185b220a1d27adb9b0833c35828e50422822,원본과 동일
+results/terrain_reward/run-E_skipped/CHECK_100.md,h1_results__1_.zip / run-E_skipped/CHECK_100.md,3a01deb595c240ded1512d1a4dc44e2d5205643942d4c62a9eb45d46d1099aa9,원본과 동일
+results/terrain_reward/run-E_skipped/REPORT_E_skipped.md,h1_results__1_.zip / run-E_skipped/REPORT_E_skipped.md,5870500624fa270c2df5cb7547125f18242f721962b590bfab952296389982b8,원본과 동일
+results/terrain_reward/run-F/REPORT_F.md,h1_results__1_.zip / run-F/REPORT_F.md,a2f03794c0b21a2ee66bd68668d50ed9affc31f04cf6c5a756a372f1e59fbf06,원본과 동일
+results/imitation_learning/run-M1/REPORT_M1.md,h1_results__1_.zip / run-M1/REPORT_M1.md,9f1ab6fecedd7373a5bd295faba8ed5f72695553e8f19a856894fbca6d2cc871,원본과 동일
+results/imitation_learning/run-M2/REPORT_M2.md,h1_results__1_.zip / run-M2/REPORT_M2.md,e16f28f5cf271841b9c6c5018c3c6173ee1a139e3719dd8ed3d80e8c9018e91b,원본과 동일
+results/terrain_reward/SUMMARY.md,h1_results__1_.zip / SUMMARY.md,2c9e676f83d70635a4309e91b2aac470928f7e04a67aca8659f47675799c7e47,원본과 동일
+results/terrain_reward/SUMMARY_skipped.md,h1_results__1_.zip / SUMMARY_skipped.md,2d3105ec2c0abd4d50def9aed3982f3a8cb591670107c847caf0370b853fd3e6,원본과 동일
+results/terrain_reward/VIDEO_REPORT.md,h1_results__1_.zip / VIDEO_REPORT.md,26b9cc3f15bf83906042697b5492db04e962cdd49229f5c8a2db175a2310cb21,원본과 동일

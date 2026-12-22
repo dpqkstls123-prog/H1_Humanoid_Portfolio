@@ -1,12 +1,21 @@
 # H1/H1_2 휴머노이드: 강화학습 실험·평가 코드
 
-Unitree H1_2(27관절) 휴머노이드가 경사 · 계단을 걷도록 강화학습을 설계하고 검증한 프로젝트(2026.09 ~ 12, 개인)에서, 공식 학습 코드 위에 **새로 추가한 부분만** 모았습니다.
+ROS 2·Gazebo 초기 실험과 Unitree H1_2(27관절) 지형 보행 학습에서 보존된 프로젝트 코드 일부를 역할별로 정리했습니다. 공식 모델 및 학습 프레임워크 전체는 포함하지 않습니다.
 
 - 학습 프레임워크: [unitree_rl_mjlab](https://github.com/unitreerobotics/unitree_rl_mjlab) (mjlab · MuJoCo Warp · rsl_rl PPO)
-- 이 폴더의 코드는 위 저장소의 `migration/` 한 폴더에 모아 두고 실행했습니다(여기서는 역할별로 나눠 정리). 단독으로는 실행되지 않습니다. `course/course.py`만 표준 라이브러리로 바로 실행됩니다.
-- 코드 작성은 AI 코딩 에이전트(Codex CLI)에 맡기고, **보상 설계 · 평가 기준 · 실험 순서 · 결과 판단은 직접** 했습니다. 각 파일이 어떤 판단에서 나왔는지 아래에 적었습니다.
+- 후반 학습·평가 코드 일부는 위 저장소의 `migration/` 폴더에 모아 두고 실행했습니다(여기서는 역할별로 나눠 정리). 단독으로는 실행되지 않습니다. `course/course.py`만 표준 라이브러리로 바로 실행됩니다.
+- 코드 작성·수정에는 AI 코딩 에이전트(Codex CLI 등)를 활용하고, **보상 설계 · 평가 기준 · 실험 순서 · 결과 판단은 직접** 했습니다. 각 파일이 어떤 판단에서 나왔는지 아래에 적었습니다.
 
-ROS 2 개발 환경과 관절·보행 명령 연동 과정은 [ROS 2 제어 연동 문서](../docs/ros2_integration/README.md)에서 확인할 수 있습니다. ROS 2 원본 작업공간 및 실행 로그는 남아 있지 않아 당시 발표 기록을 토대로 정리했습니다.
+ROS 2 개발 환경과 관절·보행 명령 연동 과정은 [ROS 2 제어 연동 문서](../docs/ros2_integration/README.md)에서 확인할 수 있습니다. 초기 ROS 2/Gazebo launch 및 Gymnasium 환경 소스는 [ros2_gazebo/](ros2_gazebo/)에, 보존된 시험 보고서는 [results/](../results/)에 정리했습니다.
+
+## 추가 복구 코드
+
+| 경로 | 내용 |
+|---|---|
+| [ros2_gazebo/](ros2_gazebo/) | 초기 ROS 2 launch 2종 및 Gymnasium 환경 코드 2종 |
+| [evaluation/render.py](evaluation/render.py) | 저장한 평가 상태의 영상 렌더링 |
+| [training_ops/gpu_smoke.py](training_ops/gpu_smoke.py) | 당시 GPU 환경 점검 |
+| [course/scenes/](course/scenes/) | 52 m 순환 코스 MJCF 3종 |
 
 ## 파일과 포트폴리오 대응
 
@@ -32,6 +41,6 @@ ROS 2 개발 환경과 관절·보행 명령 연동 과정은 [ROS 2 제어 연�
 
 ## 포함하지 않은 것
 
-- 학습된 정책(체크포인트) · 원본 학습 로그: 이 폴더에 포함하지 않으며, 시연 영상은 [영상 모음 페이지](https://dpqkstls123-prog.github.io/H1_Humanoid_Portfolio/humanoid/)에 있습니다.
+- 학습된 정책(체크포인트) 전체와 학습 환경 전체는 이 폴더에 포함하지 않으며, 보존된 수치 로그는 [results/](../results/)에, 시연 영상은 [영상 모음 페이지](https://dpqkstls123-prog.github.io/H1_Humanoid_Portfolio/humanoid/)에 있습니다.
 - AMASS 모션 데이터: 라이선스상 재배포할 수 없어 넣지 않았습니다.
-- 13 · 14주차 보상(선 따라가기 · 상체 숙임 · 지형별 보상) 코드: 원본 코드가 남아 있지 않습니다.
+- 13·14주차 일부 지형별 보상 구현의 전체 소스는 포함하지 않으며, 실제 확인된 설정과 평가 기록은 [results/circular_course/](../results/circular_course/)에서 확인할 수 있습니다.

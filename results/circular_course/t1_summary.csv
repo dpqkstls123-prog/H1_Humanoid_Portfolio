@@ -1,0 +1,4 @@
+policy,course,completion_rate,completion_s,mean_distance_pct,max_deviation_m,mean_deviation_m,passed_start_flat,passed_corner_1,passed_slope_up,passed_slope_down,passed_corner_2,passed_side_2_flat,passed_corner_3,passed_stairs_up,passed_stairs_down,passed_corner_4,passed_finish_flat
+T1,course_easy,0.8,103.73500000000001,87.5,0.5377814378245915,0.19626575018502812,1.0,1.0,1.0,1.0,0.8,0.8,0.8,0.8,0.8,0.8,0.8
+T1,course_main,0.4,109.86000000000001,74.1581963338413,1.0550537774084097,0.20754788571932914,1.0,1.0,1.0,1.0,0.8,0.8,0.6,0.4,0.4,0.4,0.4
+T1,course_challenge,0.0,,61.790025789469574,1.0550537774084097,0.20197672869392091,1.0,1.0,1.0,1.0,0.8,0.8,0.6,0.0,0.0,0.0,0.0

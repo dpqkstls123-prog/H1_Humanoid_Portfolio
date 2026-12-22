@@ -1,0 +1,50 @@
+Nov 26 17:26:06 WORKSTATION python[3201]:      Episode_Reward/body_orientation_l2: -0.0128
+Nov 26 17:26:06 WORKSTATION python[3201]:                     Episode_Reward/pose: 0.1420
+Nov 26 17:26:06 WORKSTATION python[3201]:             Episode_Reward/body_ang_vel: -0.0189
+Nov 26 17:26:06 WORKSTATION python[3201]:         Episode_Reward/angular_momentum: -0.0251
+Nov 26 17:26:06 WORKSTATION python[3201]:            Episode_Reward/is_terminated: -0.0952
+Nov 26 17:26:06 WORKSTATION python[3201]:             Episode_Reward/joint_acc_l2: -0.1384
+Nov 26 17:26:06 WORKSTATION python[3201]:         Episode_Reward/joint_pos_limits: -0.0914
+Nov 26 17:26:06 WORKSTATION python[3201]:           Episode_Reward/action_rate_l2: -0.8466
+Nov 26 17:26:06 WORKSTATION python[3201]:                Episode_Reward/foot_gait: 0.2555
+Nov 26 17:26:06 WORKSTATION python[3201]:           Episode_Reward/foot_clearance: -0.1128
+Nov 26 17:26:06 WORKSTATION python[3201]:                Episode_Reward/foot_slip: -0.0193
+Nov 26 17:26:06 WORKSTATION python[3201]:             Episode_Reward/soft_landing: -0.0285
+Nov 26 17:26:06 WORKSTATION python[3201]:              Episode_Reward/stand_still: -0.0265
+Nov 26 17:26:06 WORKSTATION python[3201]:          Episode_Reward/self_collisions: -0.0140
+Nov 26 17:26:06 WORKSTATION python[3201]:         Episode_Reward/forward_progress: 0.1486
+Nov 26 17:26:06 WORKSTATION python[3201]:            Episode_Reward/line_tracking: 0.2484
+Nov 26 17:26:06 WORKSTATION python[3201]:               Episode_Reward/torso_lean: 0.0170
+Nov 26 17:26:06 WORKSTATION python[3201]:         Episode_Metrics/mean_action_acc: 1.3192
+Nov 26 17:26:06 WORKSTATION python[3201]:               Curriculum/terrain_levels: 4.7905
+Nov 26 17:26:06 WORKSTATION python[3201]:              Metrics/twist/error_vel_xy: 1.0487
+Nov 26 17:26:06 WORKSTATION python[3201]:             Metrics/twist/error_vel_yaw: 1.6950
+Nov 26 17:26:06 WORKSTATION python[3201]:            Episode_Termination/time_out: 1.4167
+Nov 26 17:26:06 WORKSTATION python[3201]:           Episode_Termination/fell_over: 1.5417
+Nov 26 17:26:06 WORKSTATION python[3201]:           Metrics/angular_momentum_mean: 1.1673
+Nov 26 17:26:06 WORKSTATION python[3201]:              Metrics/slip_velocity_mean: 0.1927
+Nov 26 17:26:06 WORKSTATION python[3201]:              Metrics/landing_force_mean: 413.5981
+Nov 26 17:26:06 WORKSTATION python[3201]: --------------------------------------------------------------------------------
+Nov 26 17:26:06 WORKSTATION python[3201]:                          Iteration time: 2.53s
+Nov 26 17:26:06 WORKSTATION python[3201]:                            Time elapsed: 01:36:48
+Nov 26 17:26:06 WORKSTATION python[3201]:                                     ETA: 05:31:32
+Nov 26 17:26:06 WORKSTATION python[3201]: Traceback (most recent call last):
+Nov 26 17:26:06 WORKSTATION python[3201]:   File "/home/USER/h1_transfer/unitree_rl_mjlab/migration/train_worker.py", line 126, in <module>
+Nov 26 17:26:06 WORKSTATION python[3201]:     try:official.run_train('Unitree-H1_2-Rough',cfg,OUT)
+Nov 26 17:26:06 WORKSTATION python[3201]:         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Nov 26 17:26:06 WORKSTATION python[3201]:   File "/home/USER/h1_transfer/unitree_rl_mjlab/scripts/train.py", line 138, in run_train
+Nov 26 17:26:06 WORKSTATION python[3201]:     runner.learn(
+Nov 26 17:26:06 WORKSTATION python[3201]:   File "/home/USER/h1_transfer/unitree_rl_mjlab/migration/train_worker.py", line 123, in learn
+Nov 26 17:26:06 WORKSTATION python[3201]:     return old_learn(self,remaining,init_at_random_ep_len)
+Nov 26 17:26:06 WORKSTATION python[3201]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Nov 26 17:26:06 WORKSTATION python[3201]:   File "/home/USER/h1_transfer/.venv/lib/python3.11/site-packages/rsl_rl/runners/on_policy_runner.py", line 115, in learn
+Nov 26 17:26:06 WORKSTATION python[3201]:     self.logger.log(
+Nov 26 17:26:06 WORKSTATION python[3201]:   File "/home/USER/h1_transfer/unitree_rl_mjlab/migration/train_worker.py", line 95, in log
+Nov 26 17:26:06 WORKSTATION python[3201]:     if MODE=='train' and (stop or time.time()>=END or min(shutil.disk_usage(OUT).free, shutil.disk_usage('/mnt/c' if Path('/mnt/c').exists() else OUT).free)<5_000_000_000):
+Nov 26 17:26:06 WORKSTATION python[3201]:                                                                                                                      ^^^^^^^^^^^^^^^^^^^^^^^
+Nov 26 17:26:06 WORKSTATION python[3201]:   File "/home/USER/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/pathlib.py", line 1235, in exists
+Nov 26 17:26:06 WORKSTATION python[3201]:     self.stat()
+Nov 26 17:26:06 WORKSTATION python[3201]:   File "/home/USER/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/pathlib.py", line 1013, in stat
+Nov 26 17:26:06 WORKSTATION python[3201]:     return os.stat(self, follow_symlinks=follow_symlinks)
+Nov 26 17:26:06 WORKSTATION python[3201]:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Nov 26 17:26:06 WORKSTATION python[3201]: OSError: [Errno 5] Input/output error: '/mnt/c'

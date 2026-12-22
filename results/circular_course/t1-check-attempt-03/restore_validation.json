@@ -1,0 +1,11 @@
+{
+  "checkpoint": "/home/USER/h1_transfer/checkpoints/progress/model_37000.pt",
+  "restored_exactly": {
+    "actor_state_dict": true,
+    "critic_state_dict": true,
+    "optimizer_state_dict": true
+  },
+  "actor_includes_observation_normalization": true,
+  "initial_completed_iterations": 37001,
+  "target_completed_iterations": 37101
+}

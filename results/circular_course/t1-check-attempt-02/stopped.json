@@ -1,0 +1,33 @@
+{
+  "time": "2026-11-26T15:42:52.046709+09:00",
+  "completed_iterations": 37016,
+  "samples_s": 13546.118897795903,
+  "iteration_s": 2.7213698830000794,
+  "reward": -1.1839585852995516,
+  "episode_length": 299.92,
+  "fall_ratio": 0.24489795918367346,
+  "terrain_level": 3.1901042461395264,
+  "wall_s": 54.60813665390015,
+  "checkpoint_label": 37015,
+  "reward_terms": {
+    "Episode_Reward/track_linear_velocity": 0.10131335258483887,
+    "Episode_Reward/track_angular_velocity": 0.13328126072883606,
+    "Episode_Reward/body_orientation_l2": -0.0032258215360343456,
+    "Episode_Reward/pose": 0.09548243880271912,
+    "Episode_Reward/body_ang_vel": -0.009500186890363693,
+    "Episode_Reward/angular_momentum": -0.01140342652797699,
+    "Episode_Reward/is_terminated": -0.05111111328005791,
+    "Episode_Reward/joint_acc_l2": -0.0654040277004242,
+    "Episode_Reward/joint_pos_limits": -0.019718658179044724,
+    "Episode_Reward/action_rate_l2": -0.3963089883327484,
+    "Episode_Reward/foot_gait": 0.13536337018013,
+    "Episode_Reward/foot_clearance": -0.08175258338451385,
+    "Episode_Reward/foot_slip": -0.009417662397027016,
+    "Episode_Reward/soft_landing": -0.01601341739296913,
+    "Episode_Reward/stand_still": -0.0086836451664567,
+    "Episode_Reward/self_collisions": -0.005343056283891201,
+    "Episode_Reward/forward_progress": 0.05442401394248009,
+    "Episode_Reward/line_tracking": 0.13081680238246918,
+    "Episode_Reward/torso_lean": 0.005467765964567661
+  }
+}

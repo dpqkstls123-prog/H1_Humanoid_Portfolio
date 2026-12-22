@@ -1,0 +1,26 @@
+[
+  {
+    "label": "D 기준",
+    "checkpoint": "/home/USER/h1_transfer/run-D/attempt-0001/model_38000.pt",
+    "forward_m": 3.216681563376195,
+    "max_lateral_m": 1.1085218642266963,
+    "fall_time_s": null,
+    "termination_terms": []
+  },
+  {
+    "label": "G 선 추종 + 상체 숙임",
+    "checkpoint": "/home/USER/h1_transfer/run-G/attempt-0001/model_38000.pt",
+    "forward_m": 4.304741136084689,
+    "max_lateral_m": 0.7488874135648275,
+    "fall_time_s": null,
+    "termination_terms": []
+  },
+  {
+    "label": "I 세 보상 · 보폭 ¼",
+    "checkpoint": "/home/USER/h1_transfer/run-I/attempt-0001/model_45000.pt",
+    "forward_m": 4.25691113650907,
+    "max_lateral_m": 1.337687839499595,
+    "fall_time_s": null,
+    "termination_terms": []
+  }
+]

@@ -1,0 +1,4 @@
+clip,side,takeoff_s,landing_s,knee_min_deg,knee_max_deg,hip_min_deg,hip_max_deg,swing_max_m,torso_mean_deg
+upstairs_01_stageii.npz,right,1.22,2.62,39.99,74.34,49.51,90.01,0.199,8.63
+upstairs_02_stageii.npz,left,2.34,2.88,56.95,106.67,29.58,86.19,0.252,5.78
+upstairs_03_stageii.npz,right,1.82,2.5,51.75,77.71,44.26,92.77,0.292,9.43
