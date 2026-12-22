@@ -44,10 +44,10 @@ python course.py
 
 ## 평가 결과
 
-최종 발표에서 사용한 seed 43 정책은 쉬움·기본 코스를 각각 5회 모두 완주했습니다. 도전 코스(10cm 계단)는 0/5로 완주하지 못했습니다.
+최종 발표에서 사용한 seed 43 정책(T4)은 쉬움·기본 코스를 각각 5회 모두 완주했습니다. 도전 코스(10cm 계단)는 0/5로 완주하지 못했습니다.
 
 - [코스 평가 및 개발 중 실험 결과](../../results/circular_course/README.md)
 - [코스 생성·경로 추종 시험 보고서](../../results/circular_course/COURSE_REPORT.md)
 - [52m 순환 코스 시연](https://dpqkstls123-prog.github.io/H1_Humanoid_Portfolio/humanoid/#course)
 
-개발 중 기록된 T1·T4·T5 시험은 최종 발표의 seed 43 평가와 별도로 확인할 수 있습니다.
+최종 발표의 seed 43 정책은 T4입니다. 같은 설정을 seed 42로 학습한 T1과 더 오래 학습한 T5의 결과도 순환 코스 실험 기록에서 확인할 수 있습니다.
